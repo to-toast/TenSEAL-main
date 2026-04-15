@@ -1,0 +1,8 @@
+{
+  "experiment_name": "exp06_cifar10_perf_summary",
+  "dataset": "CIFAR-100",
+  "data_root": "F:/crypto/TenSEAL-main/experiment/cifar/cifar100",
+  "dataset_dir": "F:/crypto/TenSEAL-main/experiment/cifar/cifar100/cifar-100-python",
+  "result_dir": "F:/crypto/TenSEAL-main/experiment/result/exp06_cifar10_perf_summary",
+  "notes": "Directory name follows current task naming, but the dataset used here is CIFAR-100."
+}

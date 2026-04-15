@@ -1,0 +1,44 @@
+[
+  {
+    "variant": "square_x1",
+    "label": "Square x1",
+    "parameter_count": 52068,
+    "best_epoch": 57,
+    "best_test_accuracy": 0.2768,
+    "final_test_accuracy": 0.276,
+    "final_test_loss": 2.9962811462402343,
+    "eval_test_accuracy": 0.2768,
+    "eval_test_loss": 2.9965446716308595,
+    "total_training_time_seconds": 993.5076775000016,
+    "avg_epoch_time_seconds_steady": 16.06817852542415,
+    "avg_inference_ms_steady": 0.16375942152542663
+  },
+  {
+    "variant": "square_x2",
+    "label": "Square x2",
+    "parameter_count": 60348,
+    "best_epoch": 53,
+    "best_test_accuracy": 0.3481,
+    "final_test_accuracy": 0.3468,
+    "final_test_loss": 2.668733947753906,
+    "eval_test_accuracy": 0.3481,
+    "eval_test_loss": 2.6756802978515624,
+    "total_training_time_seconds": 877.1651197000028,
+    "avg_epoch_time_seconds_steady": 14.102513525423632,
+    "avg_inference_ms_steady": 0.14126908644069833
+  },
+  {
+    "variant": "cheb_square_x2",
+    "label": "Cheb+Square x2",
+    "parameter_count": 60348,
+    "best_epoch": 60,
+    "best_test_accuracy": 0.3699,
+    "final_test_accuracy": 0.3699,
+    "final_test_loss": 2.625381911087036,
+    "eval_test_accuracy": 0.3699,
+    "eval_test_loss": 2.508760852050781,
+    "total_training_time_seconds": 525.9650036999992,
+    "avg_epoch_time_seconds_steady": 8.338640986440577,
+    "avg_inference_ms_steady": 0.08432266610168695
+  }
+]

@@ -1,0 +1,13 @@
+avg_confidence_drop: -9.147448806962832e-05
+avg_encrypted_conv_stage_time_seconds: 0.38776062600081784
+avg_encryption_time_seconds: 0.012063920999353286
+avg_gap_ratio: 1.0003066835247574
+avg_max_abs_diff: 0.04084559151484464
+avg_mean_abs_diff: 0.01744796520695204
+avg_pipeline_time_per_sample_seconds: 0.40075121100031535
+avg_post_conv_plain_stage_time_seconds: 0.0009266640001442284
+avg_rmse: 0.021345706823201093
+encrypted_accuracy: 0.99
+num_samples: 100
+prediction_match_rate: 1.0
+within_tolerance_rate: 1.0

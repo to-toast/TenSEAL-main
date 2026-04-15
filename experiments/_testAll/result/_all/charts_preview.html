@@ -1,0 +1,177 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CKKS瀹為獙缁撴灉鍥捐〃</title>
+    <style>
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        .chart-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 30px;
+        }
+        .chart-card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .chart-card:hover {
+            transform: translateY(-5px);
+        }
+        .chart-image {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+        .chart-desc {
+            margin-top: 15px;
+            font-size: 14px;
+            color: #666;
+            line-height: 1.5;
+        }
+        .stats-summary {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .stats-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        .stats-table th, .stats-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .stats-table th {
+            background-color: #f8f9fa;
+            font-weight: bold;
+            color: #333;
+        }
+        .stats-table tr:hover {
+            background-color: #f5f5f5;
+        }
+    </style>
+</head>
+<body>
+    <h1>CKKS鍚屾€佸姞瀵嗗疄楠岀粨鏋滃浘琛?/h1>
+
+    <div class="stats-summary">
+        <h2>瀹為獙缁撴灉鎽樿</h2>
+        <table class="stats-table">
+            <tr>
+                <th>鎸囨爣</th>
+                <th>鍊?/th>
+                <th>璇存槑</th>
+            </tr>
+            <tr>
+                <td>鍔犲瘑鍑嗙‘鐜?/td>
+                <td>99.00%</td>
+                <td>100涓祴璇曟牱鏈腑鐨勬纭巼</td>
+            </tr>
+            <tr>
+                <td>棰勬祴鍖归厤鐜?/td>
+                <td>100.00%</td>
+                <td>鍔犲瘑棰勬祴涓庢槑鏂囬娴嬪畬鍏ㄤ竴鑷?/td>
+            </tr>
+            <tr>
+                <td>骞冲潎RMSE</td>
+                <td>0.0213</td>
+                <td>鍔犲瘑涓庢槑鏂囪緭鍑虹殑鍧囨柟鏍硅宸?/td>
+            </tr>
+            <tr>
+                <td>骞冲潎澶勭悊鏃堕棿</td>
+                <td>0.401绉?鏍锋湰</td>
+                <td>鍗曚釜鏍锋湰鐨勫姞瀵嗘帹鐞嗘椂闂?/td>
+            </tr>
+            <tr>
+                <td>鏍锋湰鏁伴噺</td>
+                <td>100</td>
+                <td>娴嬭瘯鏍锋湰鎬绘暟</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="chart-grid">
+        <!-- 鍥捐〃1: 鍔犲瘑鍑嗙‘鐜囬殢鏍锋湰鏁伴噺鍙樺寲 -->
+        <div class="chart-card">
+            <img src="figures/accuracy_vs_samples.png" alt="鍔犲瘑鍑嗙‘鐜囬殢鏍锋湰鏁伴噺鍙樺寲" class="chart-image">
+            <div class="chart-desc">
+                灞曠ず涓嶅悓鏍锋湰鏁伴噺锛?0, 20, 50, 100锛変笅鐨勫姞瀵嗗噯纭巼鍙樺寲瓒嬪娍銆傞殢鐫€鏍锋湰鏁伴噺澧炲姞锛屽噯纭巼瓒嬩簬绋冲畾鍦?9%銆?
+            </div>
+        </div>
+
+        <!-- 鍥捐〃2: 涓嶅悓闅惧害缁勭殑鍔犲瘑鍑嗙‘鐜?-->
+        <div class="chart-card">
+            <img src="figures/difficulty_groups_accuracy.png" alt="涓嶅悓闅惧害缁勭殑鍔犲瘑鍑嗙‘鐜? class="chart-image">
+            <div class="chart-desc">
+                鏍规嵁鏍锋湰鍒嗙被闅惧害锛堢畝鍗曘€佷腑绛夈€佸洶闅撅級灞曠ず鍔犲瘑鍑嗙‘鐜囥€傜畝鍗曞拰涓瓑鏍锋湰杈惧埌100%鍑嗙‘鐜囷紝鍥伴毦鏍锋湰涓?7.06%銆?
+            </div>
+        </div>
+
+        <!-- 鍥捐〃3: 鍔犲瘑鎺ㄧ悊璇樊鎸囨爣 -->
+        <div class="chart-card">
+            <img src="figures/error_metrics.png" alt="鍔犲瘑鎺ㄧ悊璇樊鎸囨爣" class="chart-image">
+            <div class="chart-desc">
+                灞曠ず涓夌璇樊鎸囨爣锛氬钩鍧囨渶澶х粷瀵硅宸?0.0408)銆佸钩鍧囩粷瀵硅宸?0.0174)鍜孯MSE(0.0213)銆傛墍鏈夎宸€煎潎浣庝簬0.05锛岃〃鏄庡姞瀵嗙簿搴﹁壇濂姐€?
+            </div>
+        </div>
+
+        <!-- 鍥捐〃4: 鍔犲瘑鎺ㄧ悊鏃堕棿鎬ц兘鍒嗘瀽 -->
+        <div class="chart-card">
+            <img src="figures/time_breakdown.png" alt="鍔犲瘑鎺ㄧ悊鏃堕棿鎬ц兘鍒嗘瀽" class="chart-image">
+            <div class="chart-desc">
+                灞曠ず鍔犲瘑鎺ㄧ悊鍚勯樁娈电殑鏃堕棿鍒嗗竷锛氬姞瀵嗘椂闂?12.1ms)銆佸姞瀵嗗嵎绉绠?387.8ms)銆佸悗缁槑鏂囪绠?0.93ms)锛屾€绘椂闂?00.8ms銆?
+            </div>
+        </div>
+
+        <!-- 鍥捐〃5: 缃俊搴﹀彉鍖栦笌Gap Ratio -->
+        <div class="chart-card">
+            <img src="figures/confidence_gap.png" alt="缃俊搴﹀彉鍖栦笌Gap Ratio" class="chart-image">
+            <div class="chart-desc">
+                宸︼細鍔犲瘑鍚庡垎绫荤疆淇″害骞冲潎鍙樺寲-0.0091%锛涘彸锛歵op1-top2宸窛姣旂巼骞冲潎涓?.0003锛岃〃鏄庡姞瀵嗗鍒嗙被缃俊搴﹀奖鍝嶆瀬灏忋€?
+            </div>
+        </div>
+
+        <!-- 鍥捐〃6: 鏍锋湰璇樊鍒嗗竷 -->
+        <div class="chart-card">
+            <img src="figures/sample_error_distribution.png" alt="鏍锋湰璇樊鍒嗗竷" class="chart-image">
+            <div class="chart-desc">
+                宸︼細100涓牱鏈殑鏈€澶х粷瀵硅宸垎甯冿紱鍙筹細骞冲潎缁濆璇樊鍒嗗竷銆傚ぇ澶氭暟鏍锋湰鐨勮宸泦涓湪0-0.1鑼冨洿鍐呫€?
+            </div>
+        </div>
+
+        <!-- 鍥捐〃7: 鍔犲瘑涓庢槑鏂囬娴嬪尮閰嶇巼 -->
+        <div class="chart-card">
+            <img src="figures/prediction_match_rate.png" alt="鍔犲瘑涓庢槑鏂囬娴嬪尮閰嶇巼" class="chart-image">
+            <div class="chart-desc">
+                涓嶅悓鏍锋湰鏁伴噺涓嬬殑鍔犲瘑棰勬祴涓庢槑鏂囬娴嬪尮閰嶇巼銆傛墍鏈夋牱鏈瓙闆嗗潎杈惧埌100%鍖归厤鐜囷紝琛ㄦ槑鍔犲瘑鎺ㄧ悊鐨勫畬鍏ㄤ竴鑷存€с€?
+            </div>
+        </div>
+    </div>
+
+    <div style="margin-top: 40px; padding: 20px; background: white; border-radius: 10px; text-align: center;">
+        <p><strong>瀹為獙淇℃伅</strong></p>
+        <p>瀹為獙鏃ユ湡: 2026-03-16 | 鏁版嵁闆? MNIST | 妯″瀷: HE-friendly CNN</p>
+        <p>鍔犲瘑鏂规: CKKS | 澶氶」寮忔ā娆℃暟: 16384 | 缂╂斁姣旂壒: 26</p>
+        <p>鍥捐〃鐢熸垚鏃堕棿: 2026-03-17</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "overall_csv": "comparison_cheb_vs_square\\overall_comparison.csv",
+  "difficulty_csv": "comparison_cheb_vs_square\\difficulty_comparison.csv",
+  "subset_csv": "comparison_cheb_vs_square\\subset_comparison.csv",
+  "figures": {
+    "zh": [
+      "comparison_cheb_vs_square\\figures_zh\\overall_rates_zh.png",
+      "comparison_cheb_vs_square\\figures_zh\\overall_errors_zh.png",
+      "comparison_cheb_vs_square\\figures_zh\\overall_times_zh.png",
+      "comparison_cheb_vs_square\\figures_zh\\difficulty_within_tolerance_zh.png",
+      "comparison_cheb_vs_square\\figures_zh\\difficulty_rmse_zh.png",
+      "comparison_cheb_vs_square\\figures_zh\\difficulty_confidence_drop_zh.png",
+      "comparison_cheb_vs_square\\figures_zh\\subset_within_tolerance_zh.png",
+      "comparison_cheb_vs_square\\figures_zh\\subset_rmse_zh.png",
+      "comparison_cheb_vs_square\\figures_zh\\subset_time_zh.png"
+    ],
+    "en": [
+      "comparison_cheb_vs_square\\figures_en\\overall_rates_en.png",
+      "comparison_cheb_vs_square\\figures_en\\overall_errors_en.png",
+      "comparison_cheb_vs_square\\figures_en\\overall_times_en.png",
+      "comparison_cheb_vs_square\\figures_en\\difficulty_within_tolerance_en.png",
+      "comparison_cheb_vs_square\\figures_en\\difficulty_rmse_en.png",
+      "comparison_cheb_vs_square\\figures_en\\difficulty_confidence_drop_en.png",
+      "comparison_cheb_vs_square\\figures_en\\subset_within_tolerance_en.png",
+      "comparison_cheb_vs_square\\figures_en\\subset_rmse_en.png",
+      "comparison_cheb_vs_square\\figures_en\\subset_time_en.png"
+    ]
+  }
+}

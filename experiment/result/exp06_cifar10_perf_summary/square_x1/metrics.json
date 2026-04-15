@@ -1,0 +1,9 @@
+{
+  "checkpoint": "F:\\crypto\\TenSEAL-main\\experiment\\result\\exp06_cifar10_perf_summary\\square_x1\\best.pt",
+  "variant": "square_x1",
+  "model_label": "Square x1",
+  "test_loss": 2.9965446716308595,
+  "test_accuracy": 0.2768,
+  "total_samples": 10000,
+  "best_epoch_from_checkpoint": 57
+}

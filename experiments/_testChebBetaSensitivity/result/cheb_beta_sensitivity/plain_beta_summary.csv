@@ -1,0 +1,6 @@
+beta,best_test_accuracy,final_test_accuracy,final_test_loss,final_avg_test_inference_time_per_sample_ms,total_training_time_seconds,best_model_path
+0.15,0.9776,0.9773,0.07538275546403601,0.32950477999984285,135.41404289996717,cheb_beta_sensitivity\beta_0p15\cheb_beta_beta_0p15.pt
+0.2,0.9784,0.9784,0.07397411831282079,0.3296545899997,134.8179397000349,cheb_beta_sensitivity\beta_0p20\cheb_beta_beta_0p20.pt
+0.25,0.979,0.9787,0.07106994600244798,0.32355820999946444,134.4208190999925,cheb_beta_sensitivity\beta_0p25\cheb_beta_beta_0p25.pt
+0.3,0.9803,0.9792,0.08032141572125256,0.3332373599987477,133.69463450001786,cheb_beta_sensitivity\beta_0p30\cheb_beta_beta_0p30.pt
+0.35,0.9791,0.9783,0.08945891064451425,0.3176907199958805,131.24223919998622,cheb_beta_sensitivity\beta_0p35\cheb_beta_beta_0p35.pt

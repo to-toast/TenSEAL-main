@@ -1,0 +1,234 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>璁粌瀹為獙缁撴灉鍥捐〃棰勮</title>
+    <style>
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-top: 40px;
+        }
+        .chart-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(550px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+        .chart-card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .chart-card:hover {
+            transform: translateY(-5px);
+        }
+        .chart-image {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+            border: 1px solid #e0e0e0;
+        }
+        .chart-desc {
+            margin-top: 15px;
+            font-size: 14px;
+            color: #666;
+            line-height: 1.5;
+        }
+        .stats-summary {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .stats-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        .stats-table th, .stats-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .stats-table th {
+            background-color: #f8f9fa;
+            font-weight: bold;
+            color: #333;
+        }
+        .stats-table tr:hover {
+            background-color: #f5f5f5;
+        }
+        .file-list {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .file-list ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .file-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .file-list li:last-child {
+            border-bottom: none;
+        }
+        .file-name {
+            font-weight: bold;
+            color: #2980b9;
+        }
+        .file-size {
+            color: #7f8c8d;
+            font-size: 0.9em;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>HE-friendly CNN璁粌瀹為獙缁撴灉鍥捐〃棰勮</h1>
+
+    <div class="stats-summary">
+        <h2>璁粌缁撴灉鎽樿</h2>
+        <table class="stats-table">
+            <tr>
+                <th>鎸囨爣</th>
+                <th>鍊?/th>
+                <th>璇存槑</th>
+            </tr>
+            <tr>
+                <td>璁粌杞暟</td>
+                <td>15 epochs</td>
+                <td>瀹屾暣鐨勮缁冭繃绋?/td>
+            </tr>
+            <tr>
+                <td>鏈€浣虫祴璇曞噯纭巼</td>
+                <td>98.20%</td>
+                <td>绗?3杞揪鍒扮殑鏈€浣虫€ц兘</td>
+            </tr>
+            <tr>
+                <td>鏈€缁堟祴璇曞噯纭巼</td>
+                <td>98.13%</td>
+                <td>璁粌缁撴潫鏃剁殑鎬ц兘</td>
+            </tr>
+            <tr>
+                <td>鏈€缁堣缁冨噯纭巼</td>
+                <td>99.15%</td>
+                <td>璁粌闆嗕笂鐨勬渶缁堝噯纭巼</td>
+            </tr>
+            <tr>
+                <td>璁粌-娴嬭瘯宸窛</td>
+                <td>1.02%</td>
+                <td>杩囨嫙鍚堢▼搴︽寚鏍?/td>
+            </tr>
+            <tr>
+                <td>骞冲潎姣忚疆鏃堕棿</td>
+                <td>9.39绉?/td>
+                <td>姣忚疆璁粌+娴嬭瘯鐨勫钩鍧囨椂闂?/td>
+            </tr>
+        </table>
+    </div>
+
+    <h2>璁粌杩囩▼鍒嗘瀽鍥捐〃</h2>
+
+    <div class="chart-grid">
+        <!-- 鍥捐〃1: 鍑嗙‘鐜囨洸绾?-->
+        <div class="chart-card">
+            <img src="training_accuracy_curves.png" alt="璁粌涓庢祴璇曞噯纭巼鏇茬嚎" class="chart-image">
+            <div class="chart-desc">
+                灞曠ず璁粌鍑嗙‘鐜囷紙钃濊壊锛夊拰娴嬭瘯鍑嗙‘鐜囷紙绾㈣壊锛夐殢璁粌杞鐨勫彉鍖栥€傜豢鑹茶櫄绾挎爣璁颁簡鏈€浣虫祴璇曞噯纭巼锛?8.20%锛夊嚭鐜扮殑绗?3杞€?
+                妯″瀷鍦ㄧ3杞嵆杈惧埌97%+鐨勬祴璇曞噯纭巼锛屾樉绀哄揩閫熸敹鏁涚壒鎬с€?
+            </div>
+        </div>
+
+        <!-- 鍥捐〃2: 鎹熷け鏇茬嚎 -->
+        <div class="chart-card">
+            <img src="training_loss_curves.png" alt="璁粌涓庢祴璇曟崯澶辨洸绾? class="chart-image">
+            <div class="chart-desc">
+                灞曠ず璁粌鎹熷け锛堣摑鑹诧級鍜屾祴璇曟崯澶憋紙绾㈣壊锛夐殢璁粌杞鐨勫彉鍖栥€傛崯澶卞€兼寔缁笅闄嶅苟瓒嬩簬绋冲畾锛岃〃鏄庢ā鍨嬫湁鏁堝涔犮€?
+                娴嬭瘯鎹熷け鏈€缁堢ǔ瀹氬湪0.066宸﹀彸锛屼笌璁粌鎹熷け锛?.052锛夊樊璺濊緝灏忋€?
+            </div>
+        </div>
+
+        <!-- 鍥捐〃3: 瀛︿範鐜囪皟搴?-->
+        <div class="chart-card">
+            <img src="learning_rate_schedule.png" alt="瀛︿範鐜囪皟搴︽洸绾? class="chart-image">
+            <div class="chart-desc">
+                灞曠ず瀛︿範鐜囬殢璁粌杞鐨勮皟鏁寸瓥鐣ャ€傞噰鐢ㄩ樁姊笅闄嶈皟搴︼細绗?杞粠5e-4闄嶈嚦2.5e-4锛岀10杞檷鑷?.25e-4锛岀15杞檷鑷?.25e-5銆?
+                瀵规暟鍧愭爣鏄剧ず娓呮櫚鐨勪笅闄嶈繃绋嬶紝鏈夊姪浜庨槻姝㈣繃鎷熷悎銆?
+            </div>
+        </div>
+
+        <!-- 鍥捐〃4: 鏃堕棿鎬ц兘鍒嗘瀽 -->
+        <div class="chart-card">
+            <img src="training_time_analysis.png" alt="璁粌鏃堕棿鎬ц兘鍒嗘瀽" class="chart-image">
+            <div class="chart-desc">
+                宸﹀浘锛氳缁冩椂闂达紙钃濊壊锛夊拰娴嬭瘯鏃堕棿锛堟鑹诧級鐨勫爢鍙犲垎甯冦€傚彸鍥撅細姣忚疆鎬绘椂闂达紙绱壊锛夊彉鍖栥€?
+                骞冲潎璁粌鏃堕棿6.22绉掞紝骞冲潎娴嬭瘯鏃堕棿3.17绉掞紝骞冲潎姣忚疆鎬绘椂闂?.39绉掞紝鏃堕棿鎬ц兘绋冲畾銆?
+            </div>
+        </div>
+
+        <!-- 鍥捐〃5: 鏀舵暃鎬у垎鏋?-->
+        <div class="chart-card">
+            <img src="convergence_analysis.png" alt="璁粌鏀舵暃鎬у垎鏋? class="chart-image">
+            <div class="chart-desc">
+                涓婂瓙鍥撅細鍑嗙‘鐜囨敹鏁涙洸绾匡紝鐏拌壊鍖哄煙涓鸿缁?娴嬭瘯宸窛銆備笅瀛愬浘锛氳繃鎷熷悎绋嬪害鍒嗘瀽鏌辩姸鍥俱€?
+                妯″瀷鍦ㄧ10杞乏鍙宠揪鍒版敹鏁涳紙娴嬭瘯鍑嗙‘鐜囧彉鍖栧皬浜?.1%锛夛紝骞冲潎杩囨嫙鍚堢▼搴︿负1.02%銆?
+            </div>
+        </div>
+
+        <!-- 鍥捐〃6: 璁粌缁撴灉鎽樿 -->
+        <div class="chart-card">
+            <img src="training_summary.png" alt="璁粌缁撴灉鎽樿" class="chart-image">
+            <div class="chart-desc">
+                缁煎悎灞曠ず璁粌缁撴灉锛氫笂閮ㄥ垎鍑嗙‘鐜囧姣旀煴鐘跺浘锛屽乏涓嬩负璁粌閰嶇疆琛ㄦ牸锛屽彸涓嬩负鎹熷け涓庤澶囦俊鎭€?
+                鍖呭惈7162涓彲璁粌鍙傛暟锛屼娇鐢–UDA璁惧璁粌锛屾潈閲嶈“鍑?e-5锛屾搴﹁鍓?.0銆?
+            </div>
+        </div>
+    </div>
+
+    <div class="file-list">
+        <h2>鐢熸垚鐨勬枃浠跺垪琛?/h2>
+        <ul>
+            <li><span class="file-name">training_accuracy_curves.png</span><span class="file-size">(176.4 KB)</span> - 璁粌涓庢祴璇曞噯纭巼鏇茬嚎</li>
+            <li><span class="file-name">training_loss_curves.png</span><span class="file-size">(162.6 KB)</span> - 璁粌涓庢祴璇曟崯澶辨洸绾?/li>
+            <li><span class="file-name">learning_rate_schedule.png</span><span class="file-size">(135.1 KB)</span> - 瀛︿範鐜囪皟搴︽洸绾?/li>
+            <li><span class="file-name">training_time_analysis.png</span><span class="file-size">(252.9 KB)</span> - 璁粌鏃堕棿鎬ц兘鍒嗘瀽</li>
+            <li><span class="file-name">convergence_analysis.png</span><span class="file-size">(248.2 KB)</span> - 璁粌鏀舵暃鎬у垎鏋?/li>
+            <li><span class="file-name">training_summary.png</span><span class="file-size">(237.0 KB)</span> - 璁粌缁撴灉鎽樿</li>
+            <li><span class="file-name">generate_training_charts.py</span> - 鍥捐〃鐢熸垚鑴氭湰</li>
+            <li><span class="file-name">route_b_history.json</span> - 鍘熷璁粌鍘嗗彶鏁版嵁</li>
+            <li><span class="file-name">training_charts_preview.html</span> - 鏈瑙堟枃浠?/li>
+        </ul>
+    </div>
+
+    <div style="margin-top: 40px; padding: 20px; background: white; border-radius: 10px; text-align: center;">
+        <p><strong>瀹為獙淇℃伅</strong></p>
+        <p>妯″瀷鏋舵瀯: HE-friendly CNN (涓ゅ眰鍗风Н锛孋hebyshev+Square婵€娲?</p>
+        <p>璁粌閰嶇疆: 15 epochs, batch_size=64, lr=5e-4, 尾=0.25</p>
+        <p>璁粌璁惧: CUDA (GPU) | 鏁版嵁闆? MNIST鎵嬪啓鏁板瓧</p>
+        <p>鍥捐〃鐢熸垚鏃堕棿: 2026-03-17</p>
+        <p>鐢熸垚鑴氭湰: <code>generate_training_charts.py</code></p>
+    </div>
+</body>
+</html>

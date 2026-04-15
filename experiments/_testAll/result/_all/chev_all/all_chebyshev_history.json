@@ -1,0 +1,234 @@
+{
+  "experiment": "AllChebyshev_Plaintext",
+  "description": "HE-friendly two-convolution model with ALL layers using ScaledChebyshevT3 activation",
+  "config": {
+    "seed": 42,
+    "batch_size": 64,
+    "test_batch_size": 256,
+    "epochs": 15,
+    "lr": 0.0005,
+    "weight_decay": 1e-05,
+    "grad_clip_norm": 5.0,
+    "data_root": "./data",
+    "output_dir": "./_all/chev_all",
+    "model_name": "all_chebyshev_mnist.pt",
+    "num_workers": 2,
+    "device": "cuda",
+    "cheb_beta": 0.25
+  },
+  "model": {
+    "name": "AllChebyshevCNN",
+    "activation_layout": {
+      "conv1": "ScaledChebyshevT3(beta=0.25)",
+      "conv2": "ScaledChebyshevT3(beta=0.25)",
+      "fc1": "ScaledChebyshevT3(beta=0.25)",
+      "fc2": "Linear"
+    },
+    "architecture": {
+      "input_shape": [
+        1,
+        28,
+        28
+      ],
+      "conv1": [
+        1,
+        4,
+        5,
+        2,
+        0
+      ],
+      "conv2": [
+        4,
+        8,
+        3,
+        2,
+        0
+      ],
+      "flatten_dim": 200,
+      "fc1": [
+        200,
+        32
+      ],
+      "fc2": [
+        32,
+        10
+      ]
+    }
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "learning_rate": 0.0005,
+      "train_loss": 0.6660737663586934,
+      "train_accuracy": 0.83745,
+      "test_loss": 0.30114918093681337,
+      "test_accuracy": 0.9198,
+      "test_inference_time_seconds": 3.9329398999980185,
+      "avg_test_inference_time_per_sample_ms": 0.3932939899998018,
+      "epoch_time_seconds": 7.176069100009045
+    },
+    {
+      "epoch": 2,
+      "learning_rate": 0.0005,
+      "train_loss": 0.24512680367628734,
+      "train_accuracy": 0.9333,
+      "test_loss": 0.1972255004286766,
+      "test_accuracy": 0.9438,
+      "test_inference_time_seconds": 3.731211300007999,
+      "avg_test_inference_time_per_sample_ms": 0.37312113000079994,
+      "epoch_time_seconds": 6.962376999988919
+    },
+    {
+      "epoch": 3,
+      "learning_rate": 0.0005,
+      "train_loss": 0.17186909331083297,
+      "train_accuracy": 0.9518166666666666,
+      "test_loss": 0.14855660224854947,
+      "test_accuracy": 0.9564,
+      "test_inference_time_seconds": 3.7282302000094205,
+      "avg_test_inference_time_per_sample_ms": 0.37282302000094203,
+      "epoch_time_seconds": 6.755173700017622
+    },
+    {
+      "epoch": 4,
+      "learning_rate": 0.0005,
+      "train_loss": 0.13573752468029657,
+      "train_accuracy": 0.9618833333333333,
+      "test_loss": 0.12782583209723233,
+      "test_accuracy": 0.9607,
+      "test_inference_time_seconds": 3.5927681000030134,
+      "avg_test_inference_time_per_sample_ms": 0.3592768100003013,
+      "epoch_time_seconds": 6.751831100002164
+    },
+    {
+      "epoch": 5,
+      "learning_rate": 0.00025,
+      "train_loss": 0.11441190744837125,
+      "train_accuracy": 0.9673333333333334,
+      "test_loss": 0.11003209105879068,
+      "test_accuracy": 0.9654,
+      "test_inference_time_seconds": 3.7413326000096276,
+      "avg_test_inference_time_per_sample_ms": 0.37413326000096275,
+      "epoch_time_seconds": 6.751483500003815
+    },
+    {
+      "epoch": 6,
+      "learning_rate": 0.00025,
+      "train_loss": 0.09921753204961618,
+      "train_accuracy": 0.97145,
+      "test_loss": 0.10238586593940854,
+      "test_accuracy": 0.9675,
+      "test_inference_time_seconds": 3.7707671000098344,
+      "avg_test_inference_time_per_sample_ms": 0.3770767100009834,
+      "epoch_time_seconds": 7.0379906999878585
+    },
+    {
+      "epoch": 7,
+      "learning_rate": 0.00025,
+      "train_loss": 0.09239965603252252,
+      "train_accuracy": 0.9736666666666667,
+      "test_loss": 0.09883339381739498,
+      "test_accuracy": 0.9672,
+      "test_inference_time_seconds": 3.6628537999931723,
+      "avg_test_inference_time_per_sample_ms": 0.3662853799993172,
+      "epoch_time_seconds": 6.752631699986523
+    },
+    {
+      "epoch": 8,
+      "learning_rate": 0.00025,
+      "train_loss": 0.08717677264312904,
+      "train_accuracy": 0.97505,
+      "test_loss": 0.09448280343674123,
+      "test_accuracy": 0.9681,
+      "test_inference_time_seconds": 3.747646900010295,
+      "avg_test_inference_time_per_sample_ms": 0.3747646900010295,
+      "epoch_time_seconds": 6.68991729998379
+    },
+    {
+      "epoch": 9,
+      "learning_rate": 0.00025,
+      "train_loss": 0.08211938721040885,
+      "train_accuracy": 0.9764333333333334,
+      "test_loss": 0.09065995924398303,
+      "test_accuracy": 0.9697,
+      "test_inference_time_seconds": 3.667987399996491,
+      "avg_test_inference_time_per_sample_ms": 0.3667987399996491,
+      "epoch_time_seconds": 6.6806188999908045
+    },
+    {
+      "epoch": 10,
+      "learning_rate": 0.000125,
+      "train_loss": 0.07769274272521337,
+      "train_accuracy": 0.9778666666666667,
+      "test_loss": 0.0873510574914515,
+      "test_accuracy": 0.9711,
+      "test_inference_time_seconds": 3.7565106000110973,
+      "avg_test_inference_time_per_sample_ms": 0.3756510600011097,
+      "epoch_time_seconds": 6.628379399975529
+    },
+    {
+      "epoch": 11,
+      "learning_rate": 0.000125,
+      "train_loss": 0.0728078322261572,
+      "train_accuracy": 0.9792833333333333,
+      "test_loss": 0.08594699738994241,
+      "test_accuracy": 0.971,
+      "test_inference_time_seconds": 3.657240299973637,
+      "avg_test_inference_time_per_sample_ms": 0.3657240299973637,
+      "epoch_time_seconds": 6.693869599985192
+    },
+    {
+      "epoch": 12,
+      "learning_rate": 0.000125,
+      "train_loss": 0.07087758468389511,
+      "train_accuracy": 0.9795666666666667,
+      "test_loss": 0.0846970062457025,
+      "test_accuracy": 0.9721,
+      "test_inference_time_seconds": 3.675184399995487,
+      "avg_test_inference_time_per_sample_ms": 0.36751843999954875,
+      "epoch_time_seconds": 6.827264300023671
+    },
+    {
+      "epoch": 13,
+      "learning_rate": 0.000125,
+      "train_loss": 0.06892881957242886,
+      "train_accuracy": 0.9801166666666666,
+      "test_loss": 0.083913253364712,
+      "test_accuracy": 0.9717,
+      "test_inference_time_seconds": 3.669016700005159,
+      "avg_test_inference_time_per_sample_ms": 0.3669016700005159,
+      "epoch_time_seconds": 6.7491196999908425
+    },
+    {
+      "epoch": 14,
+      "learning_rate": 0.000125,
+      "train_loss": 0.06730607215315104,
+      "train_accuracy": 0.9806333333333334,
+      "test_loss": 0.0825295938488096,
+      "test_accuracy": 0.9714,
+      "test_inference_time_seconds": 3.6187661000003573,
+      "avg_test_inference_time_per_sample_ms": 0.36187661000003574,
+      "epoch_time_seconds": 6.8022201000130735
+    },
+    {
+      "epoch": 15,
+      "learning_rate": 6.25e-05,
+      "train_loss": 0.06565572029451529,
+      "train_accuracy": 0.9808333333333333,
+      "test_loss": 0.08184992472454905,
+      "test_accuracy": 0.9726,
+      "test_inference_time_seconds": 3.7002217000117525,
+      "avg_test_inference_time_per_sample_ms": 0.37002217000117527,
+      "epoch_time_seconds": 6.766908499994315
+    }
+  ],
+  "summary": {
+    "best_test_accuracy": 0.9726,
+    "final_test_accuracy": 0.9726,
+    "final_test_loss": 0.08184992472454905,
+    "final_test_inference_time_seconds": 3.5769541999907233,
+    "final_avg_test_inference_time_per_sample_ms": 0.3576954199990723,
+    "total_training_time_seconds": 102.02585459995316,
+    "best_model_path": "_all\\chev_all\\best_all_chebyshev.pt"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "checkpoint": "F:\\crypto\\TenSEAL-main\\experiment\\result\\exp01_cifar10_square_x1\\best.pt",
+  "test_loss": 1.1689857818603515,
+  "test_accuracy": 0.6,
+  "total_samples": 10000,
+  "per_class_accuracy": {
+    "airplane": 0.667,
+    "automobile": 0.685,
+    "bird": 0.461,
+    "cat": 0.384,
+    "deer": 0.486,
+    "dog": 0.535,
+    "frog": 0.72,
+    "horse": 0.642,
+    "ship": 0.753,
+    "truck": 0.667
+  }
+}

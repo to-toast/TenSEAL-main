@@ -1,0 +1,14 @@
+\begin{table}[htbp]
+\centering
+\caption{CKKS inference time breakdown on 100 CIFAR-10 test samples}
+\label{tab:ckks-time-breakdown}
+\begin{tabular}{lccccc}
+\toprule
+Model & Total Time (s) & Encryption (s) & Encrypted Conv (s) & Decryption (s) & Post-process (s) \\
+\midrule
+Square x1 & 0.915987 & 0.030993 & 0.805419 & 0.077287 & 0.000125 \\
+Square x2 & 0.675009 & 0.021993 & 0.591510 & 0.050583 & 0.009046 \\
+Cheb+Square x2 & 0.676879 & 0.021964 & 0.593962 & 0.050343 & 0.008706 \\
+\bottomrule
+\end{tabular}
+\end{table}

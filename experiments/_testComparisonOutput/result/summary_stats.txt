@@ -1,0 +1,13 @@
+Comparison Results Summary
+==========================
+
+Prediction match: True
+Plaintext prediction: class 3
+Encrypted prediction: class 3
+
+Maximum absolute difference: 0.178557 (class 5)
+Maximum relative difference: 8.30%
+Average relative difference: 3.43%
+Median relative difference: 2.55%
+
+Tolerance check: PASS (threshold: 0.2)
