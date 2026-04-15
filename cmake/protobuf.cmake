@@ -1,24 +1,14 @@
-# Try to use local protobuf copy first, fall back to FetchContent if not available
-if(EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/third_party/seal/thirdparty/protobuf-src/cmake/CMakeLists.txt)
-    message(STATUS "Using local protobuf from third_party/seal/thirdparty/protobuf-src/")
+include(FetchContent)
 
-    # Set variables as if FetchContent had populated them
-    set(protocolbuffers_protobuf_SOURCE_DIR ${CMAKE_CURRENT_SOURCE_DIR}/third_party/seal/thirdparty/protobuf-src)
-    set(protocolbuffers_protobuf_BINARY_DIR ${CMAKE_CURRENT_BINARY_DIR}/third_party/seal/thirdparty/protobuf-build)
-else()
-    # Use FetchContent to download protobuf
-    include(FetchContent)
+set(Protobuf_USE_STATIC_LIBS ON)
+set(Protobuf_MSVC_STATIC_RUNTIME OFF)
 
-    set(Protobuf_USE_STATIC_LIBS ON)
-    set(Protobuf_MSVC_STATIC_RUNTIME OFF)
-
-    FetchContent_Declare(
-      protocolbuffers_protobuf
-      GIT_REPOSITORY https://github.com/protocolbuffers/protobuf
-      GIT_TAG        v3.15.8
-    )
-    FetchContent_MakeAvailable(protocolbuffers_protobuf)
-endif()
+FetchContent_Declare(
+  protocolbuffers_protobuf
+  GIT_REPOSITORY https://github.com/protocolbuffers/protobuf
+  GIT_TAG        v3.15.8
+)
+FetchContent_MakeAvailable(protocolbuffers_protobuf)
 
 set(Protobuf_ROOT ${protocolbuffers_protobuf_SOURCE_DIR}/cmake)
 set(Protobuf_DIR ${Protobuf_ROOT}/${CMAKE_INSTALL_LIBDIR}/cmake/protobuf)

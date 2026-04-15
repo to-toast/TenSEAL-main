@@ -1,4 +1,0 @@
-num_classes: 10
-mean_abs_diff: 0.06482981089999999
-max_abs_diff: 0.17855656
-mean_rel_diff_percent: 3.425216818

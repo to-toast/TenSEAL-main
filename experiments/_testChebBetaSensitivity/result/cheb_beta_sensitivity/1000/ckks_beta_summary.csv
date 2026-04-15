@@ -1,2 +1,0 @@
-beta,num_samples,encrypted_accuracy,prediction_match_rate,within_tolerance_rate,avg_max_abs_diff,avg_mean_abs_diff,avg_rmse,avg_gap_ratio,avg_confidence_drop,avg_pipeline_time_per_sample_seconds,avg_encryption_time_seconds,avg_encrypted_conv_stage_time_seconds,avg_post_conv_plain_stage_time_seconds
-0.25,1000,0.981,1.0,1.0,0.02949876661747848,0.012914949105914734,0.015634906510878135,1.0007297528974717,-3.107949994240206e-05,0.12184381419987766,0.006131608100084123,0.11530746770009864,0.00040473839969490654

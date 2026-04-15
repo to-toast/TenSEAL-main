@@ -1,9 +1,0 @@
-B2 Experiment Statistics
-========================
-best_test_accuracy: 0.980400
-final_test_accuracy: 0.977800
-final_test_loss: 0.208880
-final_test_inference_time_seconds: 1.118244
-final_avg_test_inference_time_per_sample_ms: 0.111824
-total_training_time_seconds: 164.370764
-best_model_path: experiments\_testB2\train\b2_square_mnist.pt
