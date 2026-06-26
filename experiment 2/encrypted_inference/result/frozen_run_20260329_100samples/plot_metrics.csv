@@ -1,0 +1,4 @@
+experiment_name,model_label,prediction_match_rate,within_tolerance_rate,avg_rmse,avg_pipeline_time_per_sample_seconds
+exp01_cifar10_square_x1,Square x1,1.0,1.0,0.007415274244382789,0.9159869389999585
+exp02_cifar10_square_x2,Square x2,1.0,1.0,0.006903089019291628,0.6750093110000671
+exp03_cifar10_cheb_square_x2,Cheb+Square x2,1.0,1.0,0.005950471071735968,0.6768793899999764

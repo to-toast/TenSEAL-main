@@ -1,0 +1,14 @@
+\begin{table}[htbp]
+\centering
+\caption{CIFAR-10 模型密文推理结果（1000 个测试样本）}
+\label{tab:cifar10-ckks-summary}
+\begin{tabular}{lccccc}
+\toprule
+模型名称 & 密文推理是否成功 & 激活配置 & 是否成功解密 & 预测标签是否可获得 & 单样本平均推理时间（s） \\
+\midrule
+Square x1 & 是 & conv1=Square, fc1=Square & 是 & 是 & 0.559426 \\
+Square x2 & 是 & conv1=Square, conv2=Square, fc1=Square & 是 & 是 & 0.570552 \\
+Cheb+Square x2 & 是 & conv1=ScaledChebyshevT3(beta=0.6), conv2=Square, fc1=Square & 是 & 是 & 0.575238 \\
+\bottomrule
+\end{tabular}
+\end{table}

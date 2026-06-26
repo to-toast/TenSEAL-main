@@ -1,0 +1,41 @@
+[
+  {
+    "model": "Square x1",
+    "experiment": "openfhe_square_x1_e2e",
+    "dataset_index": 5422,
+    "label": 1,
+    "plain_prediction": 1,
+    "encrypted_prediction": 1,
+    "prediction_match": 1,
+    "rmse": 3.735611919e-07,
+    "total_seconds": 15.9637709,
+    "ring_dimension": 32768,
+    "batch_size": 16384
+  },
+  {
+    "model": "Square x2",
+    "experiment": "openfhe_square_x2_e2e",
+    "dataset_index": 5422,
+    "label": 1,
+    "plain_prediction": 1,
+    "encrypted_prediction": 1,
+    "prediction_match": 1,
+    "rmse": 1.488791429e-06,
+    "total_seconds": 134.890936,
+    "ring_dimension": 32768,
+    "batch_size": 16384
+  },
+  {
+    "model": "Cheb+Square x2",
+    "experiment": "openfhe_cheb_square_x2_e2e",
+    "dataset_index": 5422,
+    "label": 1,
+    "plain_prediction": 1,
+    "encrypted_prediction": 1,
+    "prediction_match": 1,
+    "rmse": 5.043394418e-07,
+    "total_seconds": 132.8478752,
+    "ring_dimension": 32768,
+    "batch_size": 16384
+  }
+]

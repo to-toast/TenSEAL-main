@@ -1,0 +1,101 @@
+{
+  "experiment": "exp05_cifar10_end_to_end_ckks_eval",
+  "model_experiment_name": "exp02_cifar10_square_x2",
+  "model_label": "Square x2",
+  "activation_config": "conv1=Square, conv2=Square, fc1=Square",
+  "config": {
+    "seed": 42,
+    "data_root": "F:/crypto/TenSEAL-main/experiment 2/dataset/cifar10",
+    "output_dir": "F:/crypto/TenSEAL-main/experiment 2/end_to_end_encrypted_inference/result",
+    "sample_indices_path": "F:/crypto/TenSEAL-main/experiment 2/encrypted_inference/result/fixed_sample_indices_1000_stratified_seed42.json",
+    "device": "cpu",
+    "num_workers": 0,
+    "test_batch_size": 1,
+    "num_test_samples": 1,
+    "tolerance": 0.2,
+    "models": [
+      "exp02_cifar10_square_x2"
+    ],
+    "poly_modulus_degree": 32768,
+    "coeff_mod_bit_sizes": [
+      60,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      60
+    ],
+    "bits_scale": 40
+  },
+  "checkpoint_info": {
+    "checkpoint_path": "F:\\crypto\\TenSEAL-main\\experiment 2\\plaintext_training\\square_x2\\result\\best.pt",
+    "best_test_accuracy_from_plaintext": 0.6518,
+    "best_epoch": 55
+  },
+  "end_to_end_encrypted_results": {
+    "overall": {
+      "num_samples": 1,
+      "successful_samples": 1,
+      "ciphertext_inference_success": true,
+      "decryption_success": true,
+      "predicted_label_available": true,
+      "encrypted_accuracy": 0.0,
+      "prediction_match_rate": 0.0,
+      "within_tolerance_rate": 0.0,
+      "avg_max_abs_diff": 9.537229555781437,
+      "avg_mean_abs_diff": 3.4681635004394176,
+      "avg_rmse": 4.551763649522953,
+      "avg_encrypt_input_seconds": 0.0888442000032228,
+      "avg_encrypted_conv1_seconds": 3.245120199997473,
+      "avg_encrypted_activation_seconds": 0.34288950000336627,
+      "avg_encrypted_linear_seconds": 54.71704789999421,
+      "avg_decrypt_output_seconds": 0.0034623999999894295,
+      "avg_pipeline_time_per_sample_seconds": 58.444045399999595
+    }
+  },
+  "details": [
+    {
+      "sample_index": 0,
+      "label": 1,
+      "ciphertext_inference_success": true,
+      "decryption_success": true,
+      "predicted_label_available": true,
+      "encrypt_input_seconds": 0.0888442000032228,
+      "encrypted_conv1_seconds": 3.245120199997473,
+      "encrypted_activation_seconds": 0.34288950000336627,
+      "encrypted_linear_seconds": 54.71704789999421,
+      "decrypt_output_seconds": 0.0034623999999894295,
+      "total_pipeline_time_seconds": 58.444045399999595,
+      "plaintext_prediction": 1,
+      "encrypted_prediction": 6,
+      "prediction_match": false,
+      "max_abs_diff": 9.537229555781437,
+      "mean_abs_diff": 3.4681635004394176,
+      "rmse": 4.551763649522953,
+      "plain_confidence": 0.6267445375016357,
+      "enc_confidence": 0.48834247189863494,
+      "within_tolerance": false
+    }
+  ],
+  "ckks_params": {
+    "poly_modulus_degree": 32768,
+    "coeff_mod_bit_sizes": [
+      60,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      60
+    ],
+    "bits_scale": 40,
+    "global_scale": 1099511627776.0
+  }
+}

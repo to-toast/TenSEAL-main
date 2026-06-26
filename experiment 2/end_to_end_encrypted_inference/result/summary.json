@@ -1,0 +1,24 @@
+[
+  {
+    "experiment_name": "exp02_cifar10_square_x2",
+    "model_label": "Square x2",
+    "activation_config": "conv1=Square, conv2=Square, fc1=Square",
+    "num_samples": 1,
+    "successful_samples": 1,
+    "ciphertext_inference_success": true,
+    "decryption_success": true,
+    "predicted_label_available": true,
+    "encrypted_accuracy": 0.0,
+    "prediction_match_rate": 0.0,
+    "within_tolerance_rate": 0.0,
+    "avg_max_abs_diff": 9.537229555781437,
+    "avg_mean_abs_diff": 3.4681635004394176,
+    "avg_rmse": 4.551763649522953,
+    "avg_encrypt_input_seconds": 0.0888442000032228,
+    "avg_encrypted_conv1_seconds": 3.245120199997473,
+    "avg_encrypted_activation_seconds": 0.34288950000336627,
+    "avg_encrypted_linear_seconds": 54.71704789999421,
+    "avg_decrypt_output_seconds": 0.0034623999999894295,
+    "avg_pipeline_time_per_sample_seconds": 58.444045399999595
+  }
+]

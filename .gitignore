@@ -181,3 +181,14 @@ dmypy.json
 
 # Bazel
 bazel-*
+
+# Local experiment artifacts that should not be uploaded directly
+openfhe-build-*/
+openfhe-build-backups/
+openfhe-development/
+**/build-mingw64-default/
+**/build/
+**/*.log
+**/*.err.log
+experiment*/dataset/cifar10/cifar-10-batches-py/
+experiment*/dataset/cifar10/cifar-10-python.tar.gz

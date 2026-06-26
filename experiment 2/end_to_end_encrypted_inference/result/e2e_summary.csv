@@ -1,0 +1,4 @@
+experiment_name,model_label,ckks_profile,num_samples,successful_samples,ciphertext_inference_success,encrypted_accuracy,prediction_match_rate,within_tolerance_rate,avg_rmse,avg_max_abs_diff,avg_pipeline_time_per_sample_seconds
+exp01_cifar10_square_x1,Square x1,8192 / [31, 26x6, 31],10,10,True,0.3,0.8,0.0,0.605186093001212,1.0812760007717426,5.187061660000109
+exp02_cifar10_square_x2,Square x2,16384 / [40, 26x8, 40],10,10,True,0.2,0.3,0.0,4.660752781777257,9.916848944753296,22.234273649999885
+exp03_cifar10_cheb_square_x2,Cheb+Square x2,16384 / [40, 26x8, 40],10,10,True,0.5,0.4,0.0,1.9907462833731955,3.4838366280888673,18.402286950000054

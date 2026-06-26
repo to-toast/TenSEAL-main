@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "data_root": "F:/crypto/TenSEAL-main/experiment/dataset/cifar10",
+  "output_dir": "F:/crypto/TenSEAL-main/experiment/encrypted_inference/result",
+  "device": "cpu",
+  "num_workers": 0,
+  "test_batch_size": 8,
+  "num_test_samples": 100,
+  "sample_sizes": [
+    10,
+    20,
+    50,
+    100
+  ],
+  "tolerance": 0.2,
+  "models": [
+    "exp01_cifar10_square_x1",
+    "exp02_cifar10_square_x2",
+    "exp03_cifar10_cheb_square_x2"
+  ],
+  "poly_modulus_degree": 8192,
+  "coeff_mod_bit_sizes": [
+    31,
+    26,
+    26,
+    26,
+    26,
+    26,
+    26,
+    31
+  ],
+  "bits_scale": 26
+}

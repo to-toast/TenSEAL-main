@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "data_root": "F:/crypto/TenSEAL-main/experiment 2/dataset/cifar10",
+  "output_dir": "F:/crypto/TenSEAL-main/experiment 2/end_to_end_encrypted_inference/result",
+  "sample_indices_path": "F:/crypto/TenSEAL-main/experiment 2/encrypted_inference/result/fixed_sample_indices_1000_stratified_seed42.json",
+  "device": "cpu",
+  "num_workers": 0,
+  "test_batch_size": 1,
+  "num_test_samples": 1,
+  "tolerance": 0.2,
+  "models": [
+    "exp02_cifar10_square_x2"
+  ],
+  "poly_modulus_degree": 32768,
+  "coeff_mod_bit_sizes": [
+    60,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    60
+  ],
+  "bits_scale": 40
+}

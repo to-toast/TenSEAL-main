@@ -1,0 +1,1808 @@
+experiment: openfhe_cheb_square_x2_e2e
+ring_dimension: 32768
+batch_size: 16384
+sample_count: 100
+rotation_keys: 138
+sample_begin: 0
+sample_local_index: 0
+dataset_index: 5422
+label: 1
+plain_prediction: 1
+expected_logits: [1.508083701, 5.185118675, -1.377742767, -0.8721038103, -3.827765942, -2.97330904, -2.463495016, -1.10887754, 1.807509184, 1.739316106]
+encrypted_logits: [1.508083732, 5.185118255, -1.377742011, -0.8721038065, -3.827765893, -2.973308936, -2.463495193, -1.108877516, 1.807508918, 1.739316412]
+encrypted_prediction: 1
+prediction_match: 1
+rmse: 3.096595124e-07
+encrypt_seconds: 0.1065419
+conv1_square_seconds: 69.7287741
+conv2_square_seconds: 121.4105638
+fc1_square_seconds: 15.8102267
+fc2_seconds: 8.1207405
+decrypt_seconds: 0.0435345
+total_seconds: 215.2204494
+sample_end: 0
+sample_begin: 1
+sample_local_index: 1
+dataset_index: 2695
+label: 2
+plain_prediction: 2
+expected_logits: [-1.953491807, -1.408883929, 4.567413807, -0.1035995632, 4.114117622, -0.7835361362, 4.457305908, -1.051678419, -3.053779364, -0.4645882249]
+encrypted_logits: [-1.953491092, -1.408884081, 4.567411833, -0.1036002892, 4.114116621, -0.7835360871, 4.457305902, -1.051678617, -3.053779919, -0.464589488]
+encrypted_prediction: 2
+prediction_match: 1
+rmse: 8.890733838e-07
+encrypt_seconds: 0.0960893
+conv1_square_seconds: 69.5913212
+conv2_square_seconds: 120.4722192
+fc1_square_seconds: 16.3027797
+fc2_seconds: 10.739127
+decrypt_seconds: 0.0455186
+total_seconds: 217.2471162
+sample_end: 1
+sample_begin: 2
+sample_local_index: 2
+dataset_index: 6270
+label: 2
+plain_prediction: 6
+expected_logits: [-0.1920819432, -0.8441438079, 0.5715607405, 1.257280231, -1.1148808, -1.386094451, 3.333331108, -2.472104073, -2.86202836, -1.02938199]
+encrypted_logits: [-0.1920813971, -0.8441452215, 0.5715609535, 1.257279669, -1.114881465, -1.386095075, 3.333332394, -2.472104974, -2.862027715, -1.029381977]
+encrypted_prediction: 6
+prediction_match: 1
+rmse: 7.98187709e-07
+encrypt_seconds: 0.1142673
+conv1_square_seconds: 67.8894765
+conv2_square_seconds: 120.4118893
+fc1_square_seconds: 15.1212851
+fc2_seconds: 12.5415163
+decrypt_seconds: 0.0433511
+total_seconds: 216.1218404
+sample_end: 2
+sample_begin: 3
+sample_local_index: 3
+dataset_index: 7126
+label: 0
+plain_prediction: 3
+expected_logits: [-0.9481694698, -1.5701015, -1.165878296, 1.037542582, -0.3303684592, -0.1634460688, 0.4398767352, -0.5153989792, 0.5252896547, -1.511534214]
+encrypted_logits: [-0.9481687274, -1.570100393, -1.165877773, 1.03754233, -0.3303684841, -0.1634460629, 0.4398754401, -0.5153988246, 0.5252897022, -1.511533532]
+encrypted_prediction: 3
+prediction_match: 1
+rmse: 6.54311941e-07
+encrypt_seconds: 0.1128656
+conv1_square_seconds: 70.3572053
+conv2_square_seconds: 120.4660608
+fc1_square_seconds: 17.7412124
+fc2_seconds: 9.9076866
+decrypt_seconds: 0.0404169
+total_seconds: 218.6255052
+sample_end: 3
+sample_begin: 4
+sample_local_index: 4
+dataset_index: 2851
+label: 4
+plain_prediction: 4
+expected_logits: [-1.230779052, -2.602509499, 1.663327456, 0.4637355208, 2.952741861, -0.5327774882, 2.026506901, 0.2846158743, -2.538923502, -1.430653214]
+encrypted_logits: [-1.230778306, -2.602508604, 1.66332602, 0.463734232, 2.952740376, -0.5327786293, 2.026506334, 0.2846154438, -2.538922447, -1.430652056]
+encrypted_prediction: 4
+prediction_match: 1
+rmse: 1.07440333e-06
+encrypt_seconds: 0.1041227
+conv1_square_seconds: 67.4754907
+conv2_square_seconds: 119.8860445
+fc1_square_seconds: 17.8552811
+fc2_seconds: 9.7295283
+decrypt_seconds: 0.0347603
+total_seconds: 215.0852815
+sample_end: 4
+sample_begin: 5
+sample_local_index: 5
+dataset_index: 923
+label: 9
+plain_prediction: 9
+expected_logits: [-3.30617094, -1.505935192, 0.2871623337, 1.406743526, -0.08012717962, 0.7438653708, 3.226272345, -0.3817197084, -4.085049629, 3.608942032]
+encrypted_logits: [-3.306169965, -1.505935648, 0.287163486, 1.406743411, -0.08012805303, 0.7438650998, 3.226271699, -0.3817178662, -4.085049121, 3.608943196]
+encrypted_prediction: 9
+prediction_match: 1
+rmse: 9.360043092e-07
+encrypt_seconds: 0.1113996
+conv1_square_seconds: 66.9511217
+conv2_square_seconds: 119.2876738
+fc1_square_seconds: 18.3534012
+fc2_seconds: 9.6835831
+decrypt_seconds: 0.0448186
+total_seconds: 214.4322412
+sample_end: 5
+sample_begin: 6
+sample_local_index: 6
+dataset_index: 4474
+label: 0
+plain_prediction: 0
+expected_logits: [5.145301342, 2.276335001, -1.194007635, -1.683206558, -1.962066412, -3.535616398, -3.599039793, -5.325862408, 0.6377797127, -0.5743073225]
+encrypted_logits: [5.14530011, 2.276335835, -1.194007452, -1.683206584, -1.962066046, -3.535616052, -3.599038843, -5.32586117, 0.6377796906, -0.5743058498]
+encrypted_prediction: 0
+prediction_match: 1
+rmse: 8.429465901e-07
+encrypt_seconds: 0.1078534
+conv1_square_seconds: 68.0723633
+conv2_square_seconds: 120.5295852
+fc1_square_seconds: 17.731817
+fc2_seconds: 9.3829986
+decrypt_seconds: 0.0518485
+total_seconds: 215.8765274
+sample_end: 6
+sample_begin: 7
+sample_local_index: 7
+dataset_index: 831
+label: 3
+plain_prediction: 3
+expected_logits: [-1.62012434, -2.501736641, -0.2852570713, 1.734556794, 0.378059566, 0.791739881, 0.9083481431, -1.420495749, -0.1892248243, -1.292434812]
+encrypted_logits: [-1.620123486, -2.501736515, -0.2852570397, 1.734556647, 0.3780592481, 0.791739961, 0.9083480317, -1.420496737, -0.189224689, -1.292434886]
+encrypted_prediction: 3
+prediction_match: 1
+rmse: 4.345621254e-07
+encrypt_seconds: 0.1012792
+conv1_square_seconds: 66.8258183
+conv2_square_seconds: 122.2987172
+fc1_square_seconds: 16.963246
+fc2_seconds: 9.3124485
+decrypt_seconds: 0.0409402
+total_seconds: 215.5425029
+sample_end: 7
+sample_begin: 8
+sample_local_index: 8
+dataset_index: 7294
+label: 5
+plain_prediction: 4
+expected_logits: [-0.7967873216, -2.319197655, 1.407756686, 0.9926295877, 1.725585699, 1.077939868, -0.4028706551, 0.1596121043, -2.218541622, -1.512701869]
+encrypted_logits: [-0.7967877268, -2.3191975, 1.407756174, 0.9926297857, 1.725585409, 1.077940286, -0.4028700554, 0.1596120966, -2.218541247, -1.51270125]
+encrypted_prediction: 4
+prediction_match: 1
+rmse: 4.039754752e-07
+encrypt_seconds: 0.0948786
+conv1_square_seconds: 66.3720084
+conv2_square_seconds: 123.7563986
+fc1_square_seconds: 16.5360568
+fc2_seconds: 8.9942857
+decrypt_seconds: 0.0437841
+total_seconds: 215.7974778
+sample_end: 8
+sample_begin: 9
+sample_local_index: 9
+dataset_index: 3289
+label: 8
+plain_prediction: 8
+expected_logits: [-0.6135240793, 1.587979674, -2.415467024, -0.2929679751, -2.673452139, -0.7673533559, -1.093946218, -6.662446976, 6.367125988, -2.143900156]
+encrypted_logits: [-0.6135258664, 1.587981004, -2.415467686, -0.2929691299, -2.673451989, -0.7673536715, -1.093946232, -6.66244811, 6.367127389, -2.143898999]
+encrypted_prediction: 8
+prediction_match: 1
+rmse: 1.06967496e-06
+encrypt_seconds: 0.1360804
+conv1_square_seconds: 69.7792327
+conv2_square_seconds: 121.4075591
+fc1_square_seconds: 16.6386853
+fc2_seconds: 7.7422349
+decrypt_seconds: 0.0387651
+total_seconds: 215.7426117
+sample_end: 9
+sample_begin: 10
+sample_local_index: 10
+dataset_index: 3449
+label: 1
+plain_prediction: 9
+expected_logits: [2.274424314, 2.454897404, -1.888604045, -0.6068760753, -0.2815045714, -0.02981137484, -2.996730089, 1.862552166, 1.176066279, 4.847200394]
+encrypted_logits: [2.274425261, 2.454898832, -1.888602841, -0.6068765289, -0.2815049697, -0.02981236942, -2.996728541, 1.862552063, 1.17606574, 4.847202512]
+encrypted_prediction: 9
+prediction_match: 1
+rmse: 1.136805918e-06
+encrypt_seconds: 0.0932301
+conv1_square_seconds: 71.1853405
+conv2_square_seconds: 121.5993138
+fc1_square_seconds: 15.5086536
+fc2_seconds: 11.319012
+decrypt_seconds: 0.0496704
+total_seconds: 219.7552763
+sample_end: 10
+sample_begin: 11
+sample_local_index: 11
+dataset_index: 4976
+label: 5
+plain_prediction: 5
+expected_logits: [-3.283180475, -3.008005381, 0.4291968644, 2.581005812, -0.5676445365, 2.790655136, -0.02944552153, 0.8418554664, -2.181420803, 0.934106946]
+encrypted_logits: [-3.283180448, -3.008005501, 0.4291975596, 2.581006458, -0.5676431735, 2.790655669, -0.02944455201, 0.8418572266, -2.181421362, 0.934106427]
+encrypted_prediction: 5
+prediction_match: 1
+rmse: 8.763112444e-07
+encrypt_seconds: 0.1130342
+conv1_square_seconds: 67.6572955
+conv2_square_seconds: 121.027465
+fc1_square_seconds: 14.6951119
+fc2_seconds: 13.6248608
+decrypt_seconds: 0.0413178
+total_seconds: 217.1592332
+sample_end: 11
+sample_begin: 12
+sample_local_index: 12
+dataset_index: 7883
+label: 9
+plain_prediction: 1
+expected_logits: [-1.809047103, 3.240568876, -2.094749451, -3.319299221, -2.171180964, -2.278013945, -1.162085176, 0.0321020931, 1.269953132, 1.186511397]
+encrypted_logits: [-1.809046661, 3.240570177, -2.094748059, -3.319302553, -2.171182548, -2.278017975, -1.16208405, 0.03210268731, 1.269952309, 1.186509643]
+encrypted_prediction: 1
+prediction_match: 1
+rmse: 1.976391972e-06
+encrypt_seconds: 0.2503648
+conv1_square_seconds: 69.0740125
+conv2_square_seconds: 124.2956446
+fc1_square_seconds: 18.7017636
+fc2_seconds: 9.9050333
+decrypt_seconds: 0.0519577
+total_seconds: 222.2788295
+sample_end: 12
+sample_begin: 13
+sample_local_index: 13
+dataset_index: 3593
+label: 2
+plain_prediction: 2
+expected_logits: [-0.5115251541, -1.585923791, 1.340003252, -0.2823457718, -0.6011481881, -0.4611317515, 0.2554507852, -0.8780010343, 0.2228012234, -2.458935261]
+encrypted_logits: [-0.511525698, -1.585924672, 1.340003815, -0.2823452796, -0.6011466957, -0.4611311519, 0.255451304, -0.8780011415, 0.222801944, -2.458936012]
+encrypted_prediction: 2
+prediction_match: 1
+rmse: 7.470612029e-07
+encrypt_seconds: 0.1070579
+conv1_square_seconds: 67.0426926
+conv2_square_seconds: 128.1039327
+fc1_square_seconds: 17.7168216
+fc2_seconds: 9.5853042
+decrypt_seconds: 0.0560822
+total_seconds: 222.6119535
+sample_end: 13
+sample_begin: 14
+sample_local_index: 14
+dataset_index: 3797
+label: 6
+plain_prediction: 6
+expected_logits: [0.2509139776, -4.820161343, -0.3972531855, 1.817506313, 0.9676904082, 0.2267072797, 3.062390804, -2.146878242, -4.425349236, -3.257025242]
+encrypted_logits: [0.2509134577, -4.820160611, -0.3972536484, 1.817505357, 0.9676908492, 0.226706999, 3.062388785, -2.146875663, -4.425347894, -3.257022924]
+encrypted_prediction: 6
+prediction_match: 1
+rmse: 1.418258148e-06
+encrypt_seconds: 0.096776
+conv1_square_seconds: 68.5357498
+conv2_square_seconds: 123.4982416
+fc1_square_seconds: 18.9622608
+fc2_seconds: 9.0790801
+decrypt_seconds: 0.0418786
+total_seconds: 220.2140381
+sample_end: 14
+sample_begin: 15
+sample_local_index: 15
+dataset_index: 898
+label: 3
+plain_prediction: 5
+expected_logits: [-3.524441957, -3.021246672, 0.2787003815, 2.842618704, 0.2608376145, 4.696049213, -0.1067069098, 1.591434956, -5.072591305, -4.143010616]
+encrypted_logits: [-3.524440781, -3.021245725, 0.2787002544, 2.842617529, 0.260835802, 4.696047696, -0.1067075607, 1.59143462, -5.072590446, -4.143010598]
+encrypted_prediction: 5
+prediction_match: 1
+rmse: 1.026570917e-06
+encrypt_seconds: 0.0967127
+conv1_square_seconds: 72.1400382
+conv2_square_seconds: 119.3504654
+fc1_square_seconds: 15.6383244
+fc2_seconds: 9.8390801
+decrypt_seconds: 0.0536846
+total_seconds: 217.1183637
+sample_end: 15
+sample_begin: 16
+sample_local_index: 16
+dataset_index: 4430
+label: 1
+plain_prediction: 8
+expected_logits: [3.704135656, 4.683344364, -2.897370338, -0.1784237772, -1.634894371, -1.662046432, -3.137415648, -3.656861544, 4.854996681, 1.284786701]
+encrypted_logits: [3.704134942, 4.683345088, -2.897370136, -0.1784232088, -1.63489399, -1.66204524, -3.137415013, -3.656862507, 4.854998824, 1.284786836]
+encrypted_prediction: 8
+prediction_match: 1
+rmse: 9.435700719e-07
+encrypt_seconds: 0.1263083
+conv1_square_seconds: 67.4683762
+conv2_square_seconds: 121.6347632
+fc1_square_seconds: 16.5890476
+fc2_seconds: 9.8384294
+decrypt_seconds: 0.0523182
+total_seconds: 215.7092984
+sample_end: 16
+sample_begin: 17
+sample_local_index: 17
+dataset_index: 7025
+label: 6
+plain_prediction: 6
+expected_logits: [-0.4320412874, -1.396351457, 1.368489981, 1.821894169, 0.8954921365, -1.448319435, 6.038239479, -2.987793207, -4.201759815, -2.290600538]
+encrypted_logits: [-0.4320387625, -1.396348622, 1.368488399, 1.821892208, 0.8954908086, -1.448321037, 6.03823707, -2.987793209, -4.201758855, -2.290598952]
+encrypted_prediction: 6
+prediction_match: 1
+rmse: 1.852827976e-06
+encrypt_seconds: 0.1066524
+conv1_square_seconds: 67.1458355
+conv2_square_seconds: 119.5212617
+fc1_square_seconds: 17.8429213
+fc2_seconds: 9.6003062
+decrypt_seconds: 0.0371658
+total_seconds: 214.2542243
+sample_end: 17
+sample_begin: 18
+sample_local_index: 18
+dataset_index: 3980
+label: 9
+plain_prediction: 9
+expected_logits: [0.2222043127, 1.46257031, 0.09061316401, 0.9549973607, 0.5458901525, 0.2786365151, 0.7059295177, 0.4167314768, -3.126966, 3.116345406]
+encrypted_logits: [0.2222034442, 1.462570404, 0.09061262967, 0.9549973795, 0.5458905344, 0.2786367845, 0.7059299343, 0.4167319135, -3.126967381, 3.116344994]
+encrypted_prediction: 9
+prediction_match: 1
+rmse: 6.089506061e-07
+encrypt_seconds: 0.1126561
+conv1_square_seconds: 70.2445399
+conv2_square_seconds: 121.4866759
+fc1_square_seconds: 17.2702375
+fc2_seconds: 9.2054566
+decrypt_seconds: 0.0548386
+total_seconds: 218.3744653
+sample_end: 18
+sample_begin: 19
+sample_local_index: 19
+dataset_index: 1106
+label: 9
+plain_prediction: 9
+expected_logits: [0.7860896587, 4.433615208, -2.067359447, -1.949937463, -3.129408836, -0.9788255095, -0.7387841344, -1.16380167, 0.4222234786, 8.379499435]
+encrypted_logits: [0.7860893755, 4.433613979, -2.067360139, -1.949938165, -3.129410042, -0.9788271225, -0.7387848861, -1.163800673, 0.4222239376, 8.379500127]
+encrypted_prediction: 9
+prediction_match: 1
+rmse: 9.415482763e-07
+encrypt_seconds: 0.0990115
+conv1_square_seconds: 65.5497996
+conv2_square_seconds: 117.2560399
+fc1_square_seconds: 15.994335
+fc2_seconds: 8.8730362
+decrypt_seconds: 0.0448165
+total_seconds: 207.8170898
+sample_end: 19
+sample_begin: 20
+sample_local_index: 20
+dataset_index: 8802
+label: 6
+plain_prediction: 6
+expected_logits: [-4.072737217, -2.304420233, -1.041615844, 2.604955435, -2.111545086, 0.2512039542, 9.495616913, -1.586275578, -5.535526276, -1.864028096]
+encrypted_logits: [-4.072735638, -2.304416428, -1.041616598, 2.604952527, -2.111545992, 0.2512002043, 9.495617499, -1.586277915, -5.535523745, -1.864024864]
+encrypted_prediction: 6
+prediction_match: 1
+rmse: 2.520596502e-06
+encrypt_seconds: 0.0961573
+conv1_square_seconds: 63.1080648
+conv2_square_seconds: 115.0462879
+fc1_square_seconds: 15.5323483
+fc2_seconds: 8.6341404
+decrypt_seconds: 0.0389636
+total_seconds: 202.4560091
+sample_end: 20
+sample_begin: 21
+sample_local_index: 21
+dataset_index: 4293
+label: 9
+plain_prediction: 9
+expected_logits: [-0.8088311553, -0.2426726669, 0.5714038014, 1.18407774, -0.571040988, 0.1775462031, -0.8495405316, 0.1932759434, -1.706668854, 2.186641693]
+encrypted_logits: [-0.8088306971, -0.2426730909, 0.571404058, 1.18407845, -0.5710402467, 0.1775473721, -0.849541503, 0.1932759388, -1.706668941, 2.18664102]
+encrypted_prediction: 9
+prediction_match: 1
+rmse: 6.542767163e-07
+encrypt_seconds: 0.1657322
+conv1_square_seconds: 63.8027811
+conv2_square_seconds: 114.0833149
+fc1_square_seconds: 15.7719976
+fc2_seconds: 7.9260991
+decrypt_seconds: 0.0407867
+total_seconds: 201.7907618
+sample_end: 21
+sample_begin: 22
+sample_local_index: 22
+dataset_index: 1803
+label: 2
+plain_prediction: 2
+expected_logits: [-1.813818455, -2.676564693, 2.180888414, 1.820584297, 2.09165144, 1.982847929, 1.558846831, 0.01384185255, -3.629302025, -5.209967136]
+encrypted_logits: [-1.813818872, -2.676564538, 2.180888881, 1.820584853, 2.091651597, 1.982848081, 1.558846955, 0.01384293912, -3.629302484, -5.209967552]
+encrypted_prediction: 2
+prediction_match: 1
+rmse: 4.850452427e-07
+encrypt_seconds: 0.090456
+conv1_square_seconds: 65.3055876
+conv2_square_seconds: 114.7502489
+fc1_square_seconds: 15.3268239
+fc2_seconds: 8.9888592
+decrypt_seconds: 0.0443766
+total_seconds: 204.5064016
+sample_end: 22
+sample_begin: 23
+sample_local_index: 23
+dataset_index: 4412
+label: 7
+plain_prediction: 7
+expected_logits: [-2.220534801, -1.808362246, -1.735122085, 2.123193026, 2.549640656, 3.94062376, -5.897420883, 8.414931297, -7.386631966, -1.812258244]
+encrypted_logits: [-2.220534399, -1.808362154, -1.735121183, 2.123193445, 2.549637496, 3.940624681, -5.897420673, 8.414927809, -7.38663019, -1.812259117]
+encrypted_prediction: 7
+prediction_match: 1
+rmse: 1.676840342e-06
+encrypt_seconds: 0.1054342
+conv1_square_seconds: 64.102047
+conv2_square_seconds: 114.1907138
+fc1_square_seconds: 14.5125263
+fc2_seconds: 10.3421981
+decrypt_seconds: 0.0435926
+total_seconds: 203.2966066
+sample_end: 23
+sample_begin: 24
+sample_local_index: 24
+dataset_index: 3681
+label: 2
+plain_prediction: 2
+expected_logits: [1.008314848, -3.849695206, 5.726053715, 0.5626484752, 4.223440647, -0.8569539189, 2.149442196, 0.09959863126, -3.258290768, -3.657171011]
+encrypted_logits: [1.008313746, -3.849694926, 5.726053193, 0.5626489825, 4.223440105, -0.8569532793, 2.149442691, 0.09959841213, -3.258291085, -3.657170292]
+encrypted_prediction: 2
+prediction_match: 1
+rmse: 5.861570541e-07
+encrypt_seconds: 0.1053838
+conv1_square_seconds: 64.2355932
+conv2_square_seconds: 114.8270571
+fc1_square_seconds: 15.4605751
+fc2_seconds: 9.3727711
+decrypt_seconds: 0.0525092
+total_seconds: 204.0539429
+sample_end: 24
+sample_begin: 25
+sample_local_index: 25
+dataset_index: 590
+label: 6
+plain_prediction: 6
+expected_logits: [-3.47086668, -0.1396834105, 0.4555697739, 2.497877359, -3.338386774, 0.7843756676, 6.510295868, -4.667215347, -1.541942477, -0.7446402311]
+encrypted_logits: [-3.470866509, -0.1396850572, 0.4555692641, 2.497877983, -3.33838523, 0.7843764633, 6.510294767, -4.667214502, -1.541944718, -0.7446400617]
+encrypted_prediction: 6
+prediction_match: 1
+rmse: 1.156824859e-06
+encrypt_seconds: 0.1049245
+conv1_square_seconds: 64.161659
+conv2_square_seconds: 113.6590053
+fc1_square_seconds: 16.0406819
+fc2_seconds: 9.111027
+decrypt_seconds: 0.0435938
+total_seconds: 203.1209438
+sample_end: 25
+sample_begin: 26
+sample_local_index: 26
+dataset_index: 5197
+label: 8
+plain_prediction: 8
+expected_logits: [-0.04712320864, -1.598113775, -3.1171875, -1.045960784, 0.1523941159, -0.430396378, -2.015685081, -1.201326847, 2.80314517, 0.4279686809]
+encrypted_logits: [-0.04712342423, -1.598113826, -3.117186449, -1.045959864, 0.1523945762, -0.4303953392, -2.015684944, -1.201326108, 2.803144788, 0.4279677664]
+encrypted_prediction: 8
+prediction_match: 1
+rmse: 6.955769278e-07
+encrypt_seconds: 0.0976236
+conv1_square_seconds: 64.2023479
+conv2_square_seconds: 113.1502248
+fc1_square_seconds: 16.855964
+fc2_seconds: 9.1434711
+decrypt_seconds: 0.0415807
+total_seconds: 203.4912639
+sample_end: 26
+sample_begin: 27
+sample_local_index: 27
+dataset_index: 2469
+label: 9
+plain_prediction: 9
+expected_logits: [0.4885513186, -0.4990400672, -0.5022918582, -1.230393171, -0.4756210446, -2.162902117, 0.6390218139, -1.655648828, -1.725803018, 3.035875559]
+encrypted_logits: [0.4885504538, -0.4990385071, -0.502292097, -1.230393225, -0.4756213626, -2.162902858, 0.6390215159, -1.655647656, -1.725801967, 3.035876526]
+encrypted_prediction: 9
+prediction_match: 1
+rmse: 8.599313565e-07
+encrypt_seconds: 0.11207
+conv1_square_seconds: 64.4704931
+conv2_square_seconds: 114.9468276
+fc1_square_seconds: 17.1015227
+fc2_seconds: 8.8762868
+decrypt_seconds: 0.0409676
+total_seconds: 205.5482203
+sample_end: 27
+sample_begin: 28
+sample_local_index: 28
+dataset_index: 5526
+label: 8
+plain_prediction: 8
+expected_logits: [-1.432608962, 0.805215776, -1.976450205, -2.961253166, -0.9768010974, -1.705561757, -6.421355724, 1.662204742, 4.823423862, 2.108301878]
+encrypted_logits: [-1.43260789, 0.8052156044, -1.976452301, -2.961252659, -0.9768015478, -1.705562201, -6.421356117, 1.662203366, 4.82342463, 2.108302169]
+encrypted_prediction: 8
+prediction_match: 1
+rmse: 9.461920849e-07
+encrypt_seconds: 0.0963808
+conv1_square_seconds: 64.4485357
+conv2_square_seconds: 119.1149542
+fc1_square_seconds: 15.4145713
+fc2_seconds: 8.4523883
+decrypt_seconds: 0.0468227
+total_seconds: 207.5737055
+sample_end: 28
+sample_begin: 29
+sample_local_index: 29
+dataset_index: 6929
+label: 5
+plain_prediction: 5
+expected_logits: [-2.439373016, -2.734384775, 3.397304535, 4.906511784, -0.2827573419, 6.405605316, 1.406383872, -0.08142022789, -4.490616322, -0.7142747641]
+encrypted_logits: [-2.439371374, -2.734385195, 3.397305668, 4.906511392, -0.2827567484, 6.405604412, 1.406385929, -0.08142150956, -4.490615968, -0.7142747476]
+encrypted_prediction: 5
+prediction_match: 1
+rmse: 1.071442783e-06
+encrypt_seconds: 0.0987871
+conv1_square_seconds: 58.7998422
+conv2_square_seconds: 108.0814896
+fc1_square_seconds: 15.2675794
+fc2_seconds: 8.0166843
+decrypt_seconds: 0.0402204
+total_seconds: 190.304679
+sample_end: 29
+sample_begin: 30
+sample_local_index: 30
+dataset_index: 4215
+label: 1
+plain_prediction: 8
+expected_logits: [2.296425343, 6.645759106, -0.4512400329, -1.575733542, -2.57886672, -3.632832527, -2.649438858, -3.930578947, 7.092433453, 3.5127635]
+encrypted_logits: [2.296424087, 6.645757567, -0.4512411464, -1.575733855, -2.578867097, -3.63283291, -2.649439195, -3.93057643, 7.092432399, 3.512762716]
+encrypted_prediction: 8
+prediction_match: 1
+rmse: 1.172281388e-06
+encrypt_seconds: 0.0939245
+conv1_square_seconds: 59.6496436
+conv2_square_seconds: 107.8183024
+fc1_square_seconds: 15.1736948
+fc2_seconds: 8.3372262
+decrypt_seconds: 0.0395421
+total_seconds: 191.1123848
+sample_end: 30
+sample_begin: 31
+sample_local_index: 31
+dataset_index: 5737
+label: 9
+plain_prediction: 9
+expected_logits: [0.2798152566, 2.250714064, -1.432803154, -0.2634763718, -2.543467999, 0.7382830977, -2.166052818, 0.9633014202, -2.53594327, 4.692775249]
+encrypted_logits: [0.2798146991, 2.250712832, -1.432804198, -0.2634763366, -2.543467397, 0.7382833296, -2.166053541, 0.9633012321, -2.535942696, 4.69277595]
+encrypted_prediction: 9
+prediction_match: 1
+rmse: 6.862486543e-07
+encrypt_seconds: 0.0946755
+conv1_square_seconds: 60.4579904
+conv2_square_seconds: 109.9354746
+fc1_square_seconds: 15.2831575
+fc2_seconds: 8.3480343
+decrypt_seconds: 0.046226
+total_seconds: 194.1656152
+sample_end: 31
+sample_begin: 32
+sample_local_index: 32
+dataset_index: 581
+label: 0
+plain_prediction: 0
+expected_logits: [4.319141865, 0.02403785288, 0.4348634779, -0.2692786455, 1.612861395, -3.189036608, -3.620926142, -0.406905055, 2.001916885, 0.432646662]
+encrypted_logits: [4.319141387, 0.02403935225, 0.4348638764, -0.2692781894, 1.612860435, -3.189035286, -3.620925141, -0.4069065276, 2.001916092, 0.4326469579]
+encrypted_prediction: 0
+prediction_match: 1
+rmse: 9.695167193e-07
+encrypt_seconds: 0.0958741
+conv1_square_seconds: 59.8753119
+conv2_square_seconds: 109.3430339
+fc1_square_seconds: 15.3454965
+fc2_seconds: 8.0746146
+decrypt_seconds: 0.0332845
+total_seconds: 192.7676986
+sample_end: 32
+sample_begin: 33
+sample_local_index: 33
+dataset_index: 1544
+label: 4
+plain_prediction: 4
+expected_logits: [-0.2734509706, -4.001650333, 2.725139856, 0.7398729324, 3.734857321, 0.2434142232, 0.5007264614, 0.5856226087, -2.41996789, -3.418528318]
+encrypted_logits: [-0.273450057, -4.001650397, 2.725139043, 0.7398728319, 3.734856403, 0.2434136617, 0.5007264696, 0.5856209589, -2.419967522, -3.41852813]
+encrypted_prediction: 4
+prediction_match: 1
+rmse: 7.456887352e-07
+encrypt_seconds: 0.0938727
+conv1_square_seconds: 59.6758993
+conv2_square_seconds: 107.1604864
+fc1_square_seconds: 15.3554312
+fc2_seconds: 8.2872853
+decrypt_seconds: 0.0309646
+total_seconds: 190.6039915
+sample_end: 33
+sample_begin: 34
+sample_local_index: 34
+dataset_index: 4147
+label: 3
+plain_prediction: 2
+expected_logits: [1.230345249, 0.9230691791, 4.603284359, 2.129409313, 0.2122088671, 2.317609072, 1.191238761, 1.743156195, -2.96173358, -0.8568375111]
+encrypted_logits: [1.230343441, 0.9230668159, 4.603284522, 2.129412566, 0.2122111376, 2.317612296, 1.191240871, 1.74315754, -2.961734209, -0.8568376932]
+encrypted_prediction: 2
+prediction_match: 1
+rmse: 2.042154583e-06
+encrypt_seconds: 0.0889037
+conv1_square_seconds: 59.6341314
+conv2_square_seconds: 105.8952377
+fc1_square_seconds: 15.8992682
+fc2_seconds: 8.1010074
+decrypt_seconds: 0.0322317
+total_seconds: 189.6508361
+sample_end: 34
+sample_begin: 35
+sample_local_index: 35
+dataset_index: 9966
+label: 6
+plain_prediction: 6
+expected_logits: [-3.939445496, -2.053742409, 2.869791746, 4.271514893, -1.081357479, 1.331587315, 8.196594238, -3.937793255, -3.695502996, -2.175702095]
+encrypted_logits: [-3.939445268, -2.053742839, 2.869791294, 4.271514286, -1.08135702, 1.331588542, 8.196589981, -3.937791137, -3.695501635, -2.175701695]
+encrypted_prediction: 6
+prediction_match: 1
+rmse: 1.647704166e-06
+encrypt_seconds: 0.1154271
+conv1_square_seconds: 60.2036457
+conv2_square_seconds: 107.0525047
+fc1_square_seconds: 15.5352165
+fc2_seconds: 8.6111136
+decrypt_seconds: 0.0390871
+total_seconds: 191.5570694
+sample_end: 35
+sample_begin: 36
+sample_local_index: 36
+dataset_index: 1371
+label: 1
+plain_prediction: 1
+expected_logits: [3.48193264, 8.893612862, -1.199496031, 1.699927568, -2.819569826, 0.7494715452, -0.3128239512, -3.628045082, 1.340678573, 3.677689791]
+encrypted_logits: [3.481932771, 8.893614566, -1.199494974, 1.699927495, -2.819570102, 0.7494705773, -0.312824293, -3.62804551, 1.340677497, 3.677691396]
+encrypted_prediction: 1
+prediction_match: 1
+rmse: 9.533709505e-07
+encrypt_seconds: 0.099635
+conv1_square_seconds: 59.7790967
+conv2_square_seconds: 107.3268864
+fc1_square_seconds: 15.1265654
+fc2_seconds: 8.6074768
+decrypt_seconds: 0.0461982
+total_seconds: 190.9859095
+sample_end: 36
+sample_begin: 37
+sample_local_index: 37
+dataset_index: 413
+label: 6
+plain_prediction: 6
+expected_logits: [2.411888361, 0.07465274632, 2.72345376, -1.11911869, -0.9635149837, -3.201631308, 6.401903152, -1.852643013, -1.637907386, -1.528570294]
+encrypted_logits: [2.411888058, 0.07465181447, 2.723453917, -1.119118419, -0.9635151846, -3.201630832, 6.401904608, -1.852643835, -1.637906437, -1.528571561]
+encrypted_prediction: 6
+prediction_match: 1
+rmse: 8.138736067e-07
+encrypt_seconds: 0.0979165
+conv1_square_seconds: 59.937921
+conv2_square_seconds: 107.5812479
+fc1_square_seconds: 14.6615086
+fc2_seconds: 8.7617596
+decrypt_seconds: 0.0322409
+total_seconds: 191.0726456
+sample_end: 37
+sample_begin: 38
+sample_local_index: 38
+dataset_index: 8244
+label: 4
+plain_prediction: 4
+expected_logits: [-1.274028301, -2.320038557, 1.600327969, 2.721850634, 3.568041563, 1.532926798, 1.887244821, 0.4675012827, -2.697545767, -3.056368351]
+encrypted_logits: [-1.274028754, -2.320038843, 1.600328582, 2.72185067, 3.568043177, 1.532926752, 1.887244887, 0.4675027033, -2.697546554, -3.056369184]
+encrypted_prediction: 4
+prediction_match: 1
+rmse: 8.130131326e-07
+encrypt_seconds: 0.0989514
+conv1_square_seconds: 60.0747399
+conv2_square_seconds: 107.1520551
+fc1_square_seconds: 14.4689391
+fc2_seconds: 8.9757164
+decrypt_seconds: 0.0470955
+total_seconds: 190.8175544
+sample_end: 38
+sample_begin: 39
+sample_local_index: 39
+dataset_index: 1315
+label: 4
+plain_prediction: 8
+expected_logits: [0.8711268902, -3.476371288, -0.03688480705, 0.2721313238, 1.145672798, -0.4859681726, -3.119844913, -1.204740524, 1.249879479, -1.519060016]
+encrypted_logits: [0.8711251813, -3.476370512, -0.03688415936, 0.2721320117, 1.145672578, -0.485966473, -3.119844649, -1.204739001, 1.249879223, -1.519059574]
+encrypted_prediction: 8
+prediction_match: 1
+rmse: 1.000209256e-06
+encrypt_seconds: 0.0964191
+conv1_square_seconds: 60.2655912
+conv2_square_seconds: 107.3590593
+fc1_square_seconds: 13.4595151
+fc2_seconds: 9.6510535
+decrypt_seconds: 0.0447143
+total_seconds: 190.8764105
+sample_end: 39
+sample_begin: 40
+sample_local_index: 40
+dataset_index: 1343
+label: 0
+plain_prediction: 0
+expected_logits: [6.022352695, 1.098146677, 1.676827788, -4.549351215, -2.451179981, -8.070772171, -0.571995914, -3.279949665, 4.840878487, -0.203322947]
+encrypted_logits: [6.022352814, 1.098145884, 1.676829328, -4.549350417, -2.451178729, -8.070769385, -0.5719963122, -3.279949034, 4.840878872, -0.203321922]
+encrypted_prediction: 0
+prediction_match: 1
+rmse: 1.213769566e-06
+encrypt_seconds: 0.096271
+conv1_square_seconds: 60.2400691
+conv2_square_seconds: 106.83391
+fc1_square_seconds: 14.0077988
+fc2_seconds: 8.6039456
+decrypt_seconds: 0.0431959
+total_seconds: 189.8252423
+sample_end: 40
+sample_begin: 41
+sample_local_index: 41
+dataset_index: 1944
+label: 4
+plain_prediction: 4
+expected_logits: [-1.149260283, -2.619066477, 1.607664108, 1.30527091, 3.325766087, 1.453600645, -1.445928454, 1.03412044, -2.427658796, -1.403151631]
+encrypted_logits: [-1.14925974, -2.619066666, 1.607663986, 1.305270485, 3.325765497, 1.453600106, -1.445927701, 1.034120651, -2.427658939, -1.403150698]
+encrypted_prediction: 4
+prediction_match: 1
+rmse: 5.166200887e-07
+encrypt_seconds: 0.1011832
+conv1_square_seconds: 60.958149
+conv2_square_seconds: 107.1156363
+fc1_square_seconds: 14.4070413
+fc2_seconds: 7.1294462
+decrypt_seconds: 0.0358137
+total_seconds: 189.7473436
+sample_end: 41
+sample_begin: 42
+sample_local_index: 42
+dataset_index: 963
+label: 6
+plain_prediction: 6
+expected_logits: [-3.265283346, -2.24015975, 2.333129406, 2.05925107, 1.254929304, -0.8608518839, 5.25948, -0.2846171856, -3.947061062, -2.371497154]
+encrypted_logits: [-3.265284578, -2.240160031, 2.333129446, 2.059251415, 1.254928304, -0.8608518488, 5.259480826, -0.2846182485, -3.947061657, -2.371497131]
+encrypted_prediction: 6
+prediction_match: 1
+rmse: 6.98947428e-07
+encrypt_seconds: 0.0868497
+conv1_square_seconds: 61.7273498
+conv2_square_seconds: 107.4883755
+fc1_square_seconds: 14.3938249
+fc2_seconds: 7.2109046
+decrypt_seconds: 0.0320716
+total_seconds: 190.9394287
+sample_end: 42
+sample_begin: 43
+sample_local_index: 43
+dataset_index: 1280
+label: 3
+plain_prediction: 7
+expected_logits: [-0.3186546564, -5.523320675, -2.230472088, 1.091697931, -0.4465022683, 2.718270779, -5.565878868, 6.033522129, -6.097626209, -2.461833477]
+encrypted_logits: [-0.3186550859, -5.523321329, -2.230472538, 1.091698039, -0.4465010425, 2.718269835, -5.565877172, 6.033520192, -6.097624306, -2.461832176]
+encrypted_prediction: 7
+prediction_match: 1
+rmse: 1.231343626e-06
+encrypt_seconds: 0.087497
+conv1_square_seconds: 61.7162139
+conv2_square_seconds: 111.6404019
+fc1_square_seconds: 14.2769267
+fc2_seconds: 9.0082771
+decrypt_seconds: 0.0475857
+total_seconds: 196.7769599
+sample_end: 43
+sample_begin: 44
+sample_local_index: 44
+dataset_index: 5754
+label: 3
+plain_prediction: 2
+expected_logits: [-2.072966814, -4.81621933, 3.004811525, 2.717725277, -2.331442833, 2.303410053, -1.075037241, 1.714976311, -2.718672037, -3.09871006]
+encrypted_logits: [-2.072966132, -4.816218904, 3.004810592, 2.717724951, -2.331442655, 2.303408816, -1.075036842, 1.714975947, -2.718671971, -3.098710087]
+encrypted_prediction: 2
+prediction_match: 1
+rmse: 5.901788305e-07
+encrypt_seconds: 0.1055671
+conv1_square_seconds: 61.4536263
+conv2_square_seconds: 108.1464194
+fc1_square_seconds: 14.5940856
+fc2_seconds: 8.3300645
+decrypt_seconds: 0.0531944
+total_seconds: 192.6830137
+sample_end: 44
+sample_begin: 45
+sample_local_index: 45
+dataset_index: 4967
+label: 7
+plain_prediction: 9
+expected_logits: [-0.7297750711, -0.3451481462, -0.2596937716, -0.5534636974, 1.015631199, -0.4899997711, 0.4377236962, -0.9298814535, -0.8839024305, 1.096499801]
+encrypted_logits: [-0.7297749455, -0.3451476664, -0.2596933262, -0.5534633654, 1.015630202, -0.4900000155, 0.4377237806, -0.929881578, -0.8839015835, 1.096501158]
+encrypted_prediction: 9
+prediction_match: 1
+rmse: 6.472865467e-07
+encrypt_seconds: 0.1091432
+conv1_square_seconds: 61.1731962
+conv2_square_seconds: 108.4010598
+fc1_square_seconds: 14.4425873
+fc2_seconds: 7.1910739
+decrypt_seconds: 0.0299131
+total_seconds: 191.3470295
+sample_end: 45
+sample_begin: 46
+sample_local_index: 46
+dataset_index: 5694
+label: 5
+plain_prediction: 5
+expected_logits: [-1.359963298, -1.492205739, 0.04354158789, 2.876603365, -2.06989646, 4.552193165, -1.995764613, 0.8901793957, -0.9706963301, -2.05142498]
+encrypted_logits: [-1.35996541, -1.492206283, 0.0435417255, 2.87660456, -2.069896069, 4.552194439, -1.995763405, 0.8901793759, -0.9706973792, -2.051426429]
+encrypted_prediction: 5
+prediction_match: 1
+rmse: 1.124244332e-06
+encrypt_seconds: 0.0880409
+conv1_square_seconds: 62.3077365
+conv2_square_seconds: 107.7345932
+fc1_square_seconds: 14.3971114
+fc2_seconds: 7.1936167
+decrypt_seconds: 0.0319505
+total_seconds: 191.7531052
+sample_end: 46
+sample_begin: 47
+sample_local_index: 47
+dataset_index: 9727
+label: 6
+plain_prediction: 0
+expected_logits: [3.499795437, -0.3126263022, 1.364429474, -0.8606320024, 0.3803074956, -4.187847137, 0.9647657871, -5.483998775, 1.573388338, -0.8295571208]
+encrypted_logits: [3.499796886, -0.3126268652, 1.364429213, -0.8606323415, 0.3803057827, -4.187848406, 0.9647656224, -5.483999245, 1.573388701, -0.8295570527]
+encrypted_prediction: 0
+prediction_match: 1
+rmse: 8.676582216e-07
+encrypt_seconds: 0.0908261
+conv1_square_seconds: 61.3136042
+conv2_square_seconds: 108.3585453
+fc1_square_seconds: 14.9535713
+fc2_seconds: 7.3728776
+decrypt_seconds: 0.0368355
+total_seconds: 192.1263926
+sample_end: 47
+sample_begin: 48
+sample_local_index: 48
+dataset_index: 7402
+label: 0
+plain_prediction: 0
+expected_logits: [5.340419292, 0.9902941585, -0.3324656188, -1.427265882, 1.490091801, -2.646067381, -3.806917191, -0.6377084255, 3.619459152, 2.292762041]
+encrypted_logits: [5.340419665, 0.9902960947, -0.3324648329, -1.427266382, 1.490091262, -2.646067853, -3.806916019, -0.6377074488, 3.619460529, 2.292764781]
+encrypted_prediction: 0
+prediction_match: 1
+rmse: 1.303740264e-06
+encrypt_seconds: 0.0876275
+conv1_square_seconds: 61.2478394
+conv2_square_seconds: 108.7217675
+fc1_square_seconds: 14.5076875
+fc2_seconds: 7.9459481
+decrypt_seconds: 0.0370859
+total_seconds: 192.5480109
+sample_end: 48
+sample_begin: 49
+sample_local_index: 49
+dataset_index: 9840
+label: 4
+plain_prediction: 7
+expected_logits: [-1.163072705, -3.661465406, 1.868491054, 2.357889175, 4.187992573, 2.445128202, -0.6550648808, 4.568069935, -5.984250546, -3.35699892]
+encrypted_logits: [-1.163074368, -3.661465669, 1.868491512, 2.357888952, 4.187991615, 2.445128505, -0.6550648965, 4.568071338, -5.984248344, -3.356998339]
+encrypted_prediction: 7
+prediction_match: 1
+rmse: 1.061067783e-06
+encrypt_seconds: 0.085455
+conv1_square_seconds: 60.7008912
+conv2_square_seconds: 108.1291991
+fc1_square_seconds: 14.5189494
+fc2_seconds: 8.1806721
+decrypt_seconds: 0.03641
+total_seconds: 191.6516261
+sample_end: 49
+sample_begin: 50
+sample_local_index: 50
+dataset_index: 7282
+label: 1
+plain_prediction: 1
+expected_logits: [0.2295905203, 11.41384506, -4.30169487, -1.237893462, -8.129489899, -1.860615253, 0.1890562177, -8.942848206, 0.1487757117, 7.680998802]
+encrypted_logits: [0.2295914321, 11.41384471, -4.301691692, -1.23789502, -8.129488162, -1.860615413, 0.1890567779, -8.942846822, 0.1487733707, 7.680997344]
+encrypted_prediction: 1
+prediction_match: 1
+rmse: 1.62358461e-06
+encrypt_seconds: 0.0895791
+conv1_square_seconds: 60.8419291
+conv2_square_seconds: 109.1230021
+fc1_square_seconds: 14.8064942
+fc2_seconds: 8.2859961
+decrypt_seconds: 0.0499134
+total_seconds: 193.1969726
+sample_end: 50
+sample_begin: 51
+sample_local_index: 51
+dataset_index: 8290
+label: 8
+plain_prediction: 8
+expected_logits: [1.242096066, -0.6926574111, 1.245998263, -2.12982583, 1.218306303, -1.006352186, -1.984306216, -2.00927496, 1.451623082, -0.4256236553]
+encrypted_logits: [1.24209629, -0.6926570246, 1.245998545, -2.129825761, 1.218306021, -1.00635224, -1.984306216, -2.009275259, 1.451622284, -0.4256230781]
+encrypted_prediction: 8
+prediction_match: 1
+rmse: 3.775309986e-07
+encrypt_seconds: 0.1000946
+conv1_square_seconds: 59.8705712
+conv2_square_seconds: 108.7035913
+fc1_square_seconds: 14.533121
+fc2_seconds: 8.25473
+decrypt_seconds: 0.0406345
+total_seconds: 191.5027917
+sample_end: 51
+sample_begin: 52
+sample_local_index: 52
+dataset_index: 8659
+label: 4
+plain_prediction: 4
+expected_logits: [0.784548521, -0.325725019, 1.366095543, -2.38114953, 2.393224001, -1.495102167, -2.685001135, -0.4384554625, 0.6363782883, -0.1653698385]
+encrypted_logits: [0.7845474954, -0.3257251027, 1.366094845, -2.381149323, 2.393224173, -1.49510211, -2.684999974, -0.4384554182, 0.6363782216, -0.165370055]
+encrypted_prediction: 4
+prediction_match: 1
+rmse: 5.49880528e-07
+encrypt_seconds: 0.0953447
+conv1_square_seconds: 59.0240634
+conv2_square_seconds: 109.4912181
+fc1_square_seconds: 14.8933125
+fc2_seconds: 8.39579
+decrypt_seconds: 0.0328783
+total_seconds: 191.9327039
+sample_end: 52
+sample_begin: 53
+sample_local_index: 53
+dataset_index: 3807
+label: 8
+plain_prediction: 1
+expected_logits: [4.145724773, 6.336424351, -4.345919609, -0.8888002038, -2.878899574, -0.5797654986, -3.090780735, -6.460632324, 3.639362812, 4.325014114]
+encrypted_logits: [4.145726442, 6.336427901, -4.345920864, -0.8888005086, -2.878899986, -0.5797653575, -3.090782841, -6.460634056, 3.639364032, 4.325016536]
+encrypted_prediction: 1
+prediction_match: 1
+rmse: 1.789651428e-06
+encrypt_seconds: 0.0947603
+conv1_square_seconds: 59.1805628
+conv2_square_seconds: 108.5492459
+fc1_square_seconds: 15.176852
+fc2_seconds: 8.2344599
+decrypt_seconds: 0.0374202
+total_seconds: 191.2733782
+sample_end: 53
+sample_begin: 54
+sample_local_index: 54
+dataset_index: 8949
+label: 7
+plain_prediction: 7
+expected_logits: [0.5743433237, -0.9983759522, -1.157774448, 0.1246011108, 2.743546963, 0.5411072373, 0.6412523389, 6.96868372, -6.468843937, 5.041958809]
+encrypted_logits: [0.574342404, -0.9983770756, -1.157774805, 0.1246009302, 2.743548124, 0.5411068892, 0.6412506752, 6.968685689, -6.468843521, 5.041960044]
+encrypted_prediction: 7
+prediction_match: 1
+rmse: 1.099089155e-06
+encrypt_seconds: 0.1046457
+conv1_square_seconds: 59.6667512
+conv2_square_seconds: 109.0943206
+fc1_square_seconds: 15.0930733
+fc2_seconds: 8.319837
+decrypt_seconds: 0.0357807
+total_seconds: 192.3144633
+sample_end: 54
+sample_begin: 55
+sample_local_index: 55
+dataset_index: 8562
+label: 2
+plain_prediction: 0
+expected_logits: [3.363188267, -2.993854284, 2.146988869, 0.4094110727, -1.208829403, 2.059568167, 1.152733922, -5.779630184, -4.674208641, -3.095780611]
+encrypted_logits: [3.363187554, -2.993851432, 2.146987147, 0.409410308, -1.208831329, 2.059566048, 1.152729727, -5.779629861, -4.674205409, -3.095779862]
+encrypted_prediction: 0
+prediction_match: 1
+rmse: 2.215808663e-06
+encrypt_seconds: 0.098392
+conv1_square_seconds: 60.176247
+conv2_square_seconds: 108.5564559
+fc1_square_seconds: 15.3225307
+fc2_seconds: 8.3545811
+decrypt_seconds: 0.0389761
+total_seconds: 192.5472313
+sample_end: 55
+sample_begin: 56
+sample_local_index: 56
+dataset_index: 2662
+label: 6
+plain_prediction: 2
+expected_logits: [-0.4110562205, -4.07737875, 1.781279206, 0.2829009295, 1.148015738, -0.2223677039, 1.09181428, -2.984304905, 0.9916817546, -2.908809662]
+encrypted_logits: [-0.4110560633, -4.07737874, 1.781279028, 0.2829007428, 1.148016161, -0.2223677051, 1.091813277, -2.98430444, 0.9916817402, -2.908809835]
+encrypted_prediction: 2
+prediction_match: 1
+rmse: 3.90122943e-07
+encrypt_seconds: 0.0960018
+conv1_square_seconds: 59.9922812
+conv2_square_seconds: 107.4864062
+fc1_square_seconds: 15.5738248
+fc2_seconds: 8.1177929
+decrypt_seconds: 0.0317588
+total_seconds: 191.2981212
+sample_end: 56
+sample_begin: 57
+sample_local_index: 57
+dataset_index: 6400
+label: 0
+plain_prediction: 0
+expected_logits: [4.595254898, 0.2125557214, 1.181239605, -2.321700335, 0.4335095286, -5.864570141, -4.477855682, 0.8000801802, 2.086816549, -1.994657636]
+encrypted_logits: [4.595255203, 0.2125564666, 1.181239902, -2.321700251, 0.4335081506, -5.864571061, -4.477856574, 0.8000797769, 2.08681733, -1.994657875]
+encrypted_prediction: 0
+prediction_match: 1
+rmse: 7.150655483e-07
+encrypt_seconds: 0.0934999
+conv1_square_seconds: 60.192572
+conv2_square_seconds: 107.9200425
+fc1_square_seconds: 15.3711799
+fc2_seconds: 8.4589378
+decrypt_seconds: 0.0349768
+total_seconds: 192.0712653
+sample_end: 57
+sample_begin: 58
+sample_local_index: 58
+dataset_index: 4170
+label: 1
+plain_prediction: 9
+expected_logits: [0.06712473929, 2.427677393, -1.354568243, -3.594258547, -0.07355064154, -2.421566963, -2.798986197, -1.131087065, 0.2890895903, 2.427743673]
+encrypted_logits: [0.0671258249, 2.427677592, -1.354568779, -3.594258986, -0.07355098133, -2.421568132, -2.798986144, -1.131087434, 0.2890886827, 2.427743005]
+encrypted_prediction: 9
+prediction_match: 1
+rmse: 6.775007005e-07
+encrypt_seconds: 0.0952775
+conv1_square_seconds: 60.053336
+conv2_square_seconds: 106.3309158
+fc1_square_seconds: 17.2286451
+fc2_seconds: 8.3489064
+decrypt_seconds: 0.0415655
+total_seconds: 192.0986959
+sample_end: 58
+sample_begin: 59
+sample_local_index: 59
+dataset_index: 4774
+label: 6
+plain_prediction: 6
+expected_logits: [1.694229484, 0.1395704299, 2.730990887, -0.8925876617, -1.694300175, -2.820681334, 7.450679779, -2.421517611, -4.877528667, -0.864371419]
+encrypted_logits: [1.694231046, 0.1395717331, 2.730992287, -0.8925877415, -1.694300573, -2.820682371, 7.450681365, -2.421518449, -4.877529526, -0.8643703087]
+encrypted_prediction: 6
+prediction_match: 1
+rmse: 1.119382981e-06
+encrypt_seconds: 0.101557
+conv1_square_seconds: 60.0605389
+conv2_square_seconds: 106.7557364
+fc1_square_seconds: 17.0365179
+fc2_seconds: 8.19015
+decrypt_seconds: 0.0461025
+total_seconds: 192.1906721
+sample_end: 59
+sample_begin: 60
+sample_local_index: 60
+dataset_index: 5194
+label: 7
+plain_prediction: 3
+expected_logits: [-2.062026739, -0.5726988316, -0.1765581071, 2.747471571, 0.1851299405, 1.837131023, 0.6995472908, 0.8204151392, -1.531385779, -0.1865724921]
+encrypted_logits: [-2.062027527, -0.572699872, -0.1765578929, 2.747472286, 0.1851306121, 1.837131607, 0.6995478782, 0.8204151781, -1.531386084, -0.1865738817]
+encrypted_prediction: 3
+prediction_match: 1
+rmse: 7.363786043e-07
+encrypt_seconds: 0.0935889
+conv1_square_seconds: 59.9636688
+conv2_square_seconds: 107.4228634
+fc1_square_seconds: 15.9293861
+fc2_seconds: 8.7720616
+decrypt_seconds: 0.0382865
+total_seconds: 192.2199081
+sample_end: 60
+sample_begin: 61
+sample_local_index: 61
+dataset_index: 8519
+label: 7
+plain_prediction: 7
+expected_logits: [-0.5431857109, -0.9459181428, -1.147588015, 0.5742856264, 1.209630251, 0.721971333, -2.2926507, 3.659570694, -2.119194269, -1.617335558]
+encrypted_logits: [-0.5431862119, -0.9459180755, -1.147587386, 0.5742858874, 1.209629885, 0.7219713183, -2.292651093, 3.659572212, -2.119195297, -1.617335998]
+encrypted_prediction: 7
+prediction_match: 1
+rmse: 6.756099229e-07
+encrypt_seconds: 0.0933959
+conv1_square_seconds: 59.931037
+conv2_square_seconds: 106.4406276
+fc1_square_seconds: 15.3423011
+fc2_seconds: 8.5833881
+decrypt_seconds: 0.0421937
+total_seconds: 190.432997
+sample_end: 61
+sample_begin: 62
+sample_local_index: 62
+dataset_index: 1136
+label: 9
+plain_prediction: 9
+expected_logits: [2.127986431, 6.223298073, -1.320213437, -1.57681489, -2.896794081, -0.9041494131, -2.536383629, -1.310843229, 1.37694478, 6.838579178]
+encrypted_logits: [2.127986915, 6.223296348, -1.320213764, -1.576815943, -2.896793922, -0.9041507079, -2.53638495, -1.310843397, 1.376945187, 6.838577539]
+encrypted_prediction: 9
+prediction_match: 1
+rmse: 1.036871556e-06
+encrypt_seconds: 0.0945552
+conv1_square_seconds: 60.0212948
+conv2_square_seconds: 107.6226093
+fc1_square_seconds: 15.2412771
+fc2_seconds: 8.6843472
+decrypt_seconds: 0.048761
+total_seconds: 191.7128994
+sample_end: 62
+sample_begin: 63
+sample_local_index: 63
+dataset_index: 1685
+label: 8
+plain_prediction: 6
+expected_logits: [-2.755757809, -2.380209446, 2.224202156, -0.03715665638, 3.493572712, 1.18813324, 5.439370155, 0.9377942085, -5.313892841, 1.264920592]
+encrypted_logits: [-2.755757258, -2.380211112, 2.224203806, -0.03715681985, 3.493573977, 1.188133612, 5.439370668, 0.9377946169, -5.31389368, 1.264920825]
+encrypted_prediction: 6
+prediction_match: 1
+rmse: 9.355990302e-07
+encrypt_seconds: 0.0942475
+conv1_square_seconds: 60.698169
+conv2_square_seconds: 111.2668495
+fc1_square_seconds: 15.4331565
+fc2_seconds: 8.6831729
+decrypt_seconds: 0.0411109
+total_seconds: 196.2167572
+sample_end: 63
+sample_begin: 64
+sample_local_index: 64
+dataset_index: 5723
+label: 1
+plain_prediction: 1
+expected_logits: [0.9632738829, 6.104464531, -0.3200735748, -1.441667795, -2.844400406, -0.6014660597, -0.5991663337, -5.247122288, -0.7615002394, 3.040762663]
+encrypted_logits: [0.9632745156, 6.104462699, -0.3200739069, -1.441666952, -2.844399668, -0.6014652156, -0.5991654386, -5.247121348, -0.7615012864, 3.040763247]
+encrypted_prediction: 1
+prediction_match: 1
+rmse: 9.464308445e-07
+encrypt_seconds: 0.0973412
+conv1_square_seconds: 59.8206177
+conv2_square_seconds: 108.244293
+fc1_square_seconds: 14.9835331
+fc2_seconds: 8.67866
+decrypt_seconds: 0.0401844
+total_seconds: 191.8646859
+sample_end: 64
+sample_begin: 65
+sample_local_index: 65
+dataset_index: 3816
+label: 2
+plain_prediction: 4
+expected_logits: [-0.6138620377, -2.981978178, 3.094793558, 0.9728882909, 3.926906109, 0.8270762563, 1.491089344, 1.259892583, 1.037312865, -3.201057434]
+encrypted_logits: [-0.6138601175, -2.981977766, 3.094793128, 0.9728876918, 3.926905307, 0.82707547, 1.49108866, 1.259892508, 1.037311779, -3.201057614]
+encrypted_prediction: 4
+prediction_match: 1
+rmse: 8.572100087e-07
+encrypt_seconds: 0.096353
+conv1_square_seconds: 60.7769505
+conv2_square_seconds: 107.8104292
+fc1_square_seconds: 15.1393415
+fc2_seconds: 8.8022206
+decrypt_seconds: 0.0387064
+total_seconds: 192.6640781
+sample_end: 65
+sample_begin: 66
+sample_local_index: 66
+dataset_index: 8333
+label: 1
+plain_prediction: 1
+expected_logits: [-0.8221971989, 3.506457806, 1.095081329, -0.248895824, -0.9972278476, 0.1507684588, 2.805808783, -1.524383783, -2.72474885, -0.4390601814]
+encrypted_logits: [-0.8221970841, 3.506457041, 1.095080606, -0.2488947493, -0.9972270996, 0.1507691988, 2.805808138, -1.52438376, -2.724748631, -0.4390599728]
+encrypted_prediction: 1
+prediction_match: 1
+rmse: 6.237207053e-07
+encrypt_seconds: 0.0946199
+conv1_square_seconds: 60.1577877
+conv2_square_seconds: 107.0394912
+fc1_square_seconds: 14.5622566
+fc2_seconds: 9.0324891
+decrypt_seconds: 0.0441636
+total_seconds: 190.9308673
+sample_end: 66
+sample_begin: 67
+sample_local_index: 67
+dataset_index: 5821
+label: 8
+plain_prediction: 2
+expected_logits: [0.9278403521, -2.370424509, 1.983667135, -0.0245989114, 0.6672078371, 1.400589585, -3.131481171, -0.3764398098, 1.363216639, 0.1785597801]
+encrypted_logits: [0.927840759, -2.370425752, 1.983666924, -0.02459778012, 0.6672084789, 1.400589727, -3.131479634, -0.3764394059, 1.36321617, 0.1785579139]
+encrypted_prediction: 2
+prediction_match: 1
+rmse: 9.846180649e-07
+encrypt_seconds: 0.0962487
+conv1_square_seconds: 60.9801283
+conv2_square_seconds: 107.8520086
+fc1_square_seconds: 14.3690525
+fc2_seconds: 8.8086345
+decrypt_seconds: 0.0492145
+total_seconds: 192.1553415
+sample_end: 67
+sample_begin: 68
+sample_local_index: 68
+dataset_index: 1259
+label: 8
+plain_prediction: 8
+expected_logits: [6.427114487, 1.053666711, -4.861693382, -3.129919767, -3.32400322, -4.908560753, -6.775914192, -2.945828438, 15.55894184, 3.34838295]
+encrypted_logits: [6.427114649, 1.05366559, -4.861693488, -3.129917828, -3.324004059, -4.908560286, -6.775914259, -2.94582696, 15.55894283, 3.348381847]
+encrypted_prediction: 8
+prediction_match: 1
+rmse: 1.018070898e-06
+encrypt_seconds: 0.0934629
+conv1_square_seconds: 60.11234
+conv2_square_seconds: 108.5283001
+fc1_square_seconds: 13.5286302
+fc2_seconds: 9.7681502
+decrypt_seconds: 0.0488775
+total_seconds: 192.0798114
+sample_end: 68
+sample_begin: 69
+sample_local_index: 69
+dataset_index: 4891
+label: 6
+plain_prediction: 6
+expected_logits: [0.7452497482, 0.009871050715, 0.8840758204, -0.3293599486, 0.7456325293, -1.124065876, 1.773750782, -0.1018141061, -1.381609797, 0.2146498263]
+encrypted_logits: [0.7452499822, 0.009872240948, 0.8840755113, -0.329360669, 0.7456330679, -1.124066758, 1.773750573, -0.1018145783, -1.381609833, 0.2146492327]
+encrypted_prediction: 6
+prediction_match: 1
+rmse: 6.143279286e-07
+encrypt_seconds: 0.0978492
+conv1_square_seconds: 61.6312166
+conv2_square_seconds: 108.4246637
+fc1_square_seconds: 13.6482234
+fc2_seconds: 9.8235311
+decrypt_seconds: 0.0409707
+total_seconds: 193.6665151
+sample_end: 69
+sample_begin: 70
+sample_local_index: 70
+dataset_index: 8105
+label: 0
+plain_prediction: 0
+expected_logits: [3.738721848, -0.7702881694, 0.7792659402, -1.234289408, 1.496132374, -1.386131883, -3.359961271, -1.939549685, 3.110501528, -0.9942849874]
+encrypted_logits: [3.738722006, -0.7702879196, 0.7792670024, -1.234289067, 1.496132334, -1.386131748, -3.359960886, -1.939548794, 3.110501477, -0.9942845389]
+encrypted_prediction: 0
+prediction_match: 1
+rmse: 4.997628183e-07
+encrypt_seconds: 0.0962096
+conv1_square_seconds: 61.4095276
+conv2_square_seconds: 108.2997214
+fc1_square_seconds: 13.744076
+fc2_seconds: 9.6337887
+decrypt_seconds: 0.0486605
+total_seconds: 193.2320408
+sample_end: 70
+sample_begin: 71
+sample_local_index: 71
+dataset_index: 4302
+label: 2
+plain_prediction: 5
+expected_logits: [-0.5554731488, -4.963585854, 1.414680839, 4.007376194, 0.8190883398, 4.959742069, 1.292008877, -2.801877022, -7.29454565, -1.833064198]
+encrypted_logits: [-0.555471621, -4.963586053, 1.414683916, 4.007375723, 0.8190883685, 4.959740905, 1.292008701, -2.801877722, -7.294545551, -1.833065126]
+encrypted_prediction: 5
+prediction_match: 1
+rmse: 1.217161359e-06
+encrypt_seconds: 0.1052207
+conv1_square_seconds: 60.4225488
+conv2_square_seconds: 108.1598467
+fc1_square_seconds: 15.504634
+fc2_seconds: 11.2518833
+decrypt_seconds: 0.0447412
+total_seconds: 195.4889498
+sample_end: 71
+sample_begin: 72
+sample_local_index: 72
+dataset_index: 404
+label: 8
+plain_prediction: 8
+expected_logits: [1.65315485, 1.830465436, -0.9032592177, -1.030802965, 0.3901179433, -0.6587370634, -4.330723763, -2.049762964, 7.675860882, 3.235683918]
+encrypted_logits: [1.653155218, 1.830464788, -0.9032593654, -1.030803414, 0.3901175672, -0.6587376796, -4.330725367, -2.049763134, 7.675861763, 3.23568378]
+encrypted_prediction: 8
+prediction_match: 1
+rmse: 6.854324588e-07
+encrypt_seconds: 0.1136289
+conv1_square_seconds: 68.5108224
+conv2_square_seconds: 122.6537733
+fc1_square_seconds: 16.0546081
+fc2_seconds: 8.7768865
+decrypt_seconds: 0.0420513
+total_seconds: 216.1518264
+sample_end: 72
+sample_begin: 73
+sample_local_index: 73
+dataset_index: 241
+label: 1
+plain_prediction: 1
+expected_logits: [-0.3271288872, 4.902249813, -0.06639393419, -1.101684451, -3.408127069, -4.006050587, -2.67358613, -5.004337311, 1.427108884, -0.1235929057]
+encrypted_logits: [-0.3271287681, 4.902247144, -0.06639436748, -1.101684525, -3.408124673, -4.00604981, -2.673584072, -5.004336164, 1.42710768, -0.1235922847]
+encrypted_prediction: 1
+prediction_match: 1
+rmse: 1.451283245e-06
+encrypt_seconds: 0.0957502
+conv1_square_seconds: 60.9324817
+conv2_square_seconds: 110.2001826
+fc1_square_seconds: 16.014347
+fc2_seconds: 8.794462
+decrypt_seconds: 0.0359498
+total_seconds: 196.0732391
+sample_end: 73
+sample_begin: 74
+sample_local_index: 74
+dataset_index: 1706
+label: 1
+plain_prediction: 1
+expected_logits: [0.2187987417, 6.360403538, 0.2502303421, -0.3796182275, -1.855593204, -0.1021073088, -2.604348898, -1.323901892, 1.733807445, 1.796689391]
+encrypted_logits: [0.2187995858, 6.360402037, 0.2502315497, -0.3796190038, -1.855592775, -0.1021078795, -2.604348784, -1.323901162, 1.733808439, 1.796688723]
+encrypted_prediction: 1
+prediction_match: 1
+rmse: 8.669994036e-07
+encrypt_seconds: 0.0951615
+conv1_square_seconds: 61.4850675
+conv2_square_seconds: 111.958633
+fc1_square_seconds: 17.2373149
+fc2_seconds: 8.1802305
+decrypt_seconds: 0.0410818
+total_seconds: 198.9975418
+sample_end: 74
+sample_begin: 75
+sample_local_index: 75
+dataset_index: 1558
+label: 4
+plain_prediction: 4
+expected_logits: [-2.684947729, -2.358489513, 4.435549259, -0.4843981862, 5.041089058, -0.8603598475, 2.960378408, 0.9239616394, -5.940347195, 0.340418458]
+encrypted_logits: [-2.684945477, -2.35848783, 4.435548944, -0.4843994319, 5.041089753, -0.860361786, 2.960379087, 0.9239615644, -5.940347388, 0.3404188892]
+encrypted_prediction: 4
+prediction_match: 1
+rmse: 1.203528699e-06
+encrypt_seconds: 0.0887501
+conv1_square_seconds: 61.5434495
+conv2_square_seconds: 109.8548442
+fc1_square_seconds: 17.1887804
+fc2_seconds: 8.8377491
+decrypt_seconds: 0.0423016
+total_seconds: 197.5559282
+sample_end: 75
+sample_begin: 76
+sample_local_index: 76
+dataset_index: 7978
+label: 4
+plain_prediction: 4
+expected_logits: [-0.09346303344, -1.671919584, 0.5205560923, 0.06768687069, 1.004709363, -0.6615832448, -0.09873434156, -1.871901631, 0.3129359186, -1.923904777]
+encrypted_logits: [-0.09346301933, -1.671919863, 0.5205555148, 0.06768686597, 1.004708897, -0.6615834223, -0.09873395685, -1.871901527, 0.3129360552, -1.923904407]
+encrypted_prediction: 4
+prediction_match: 1
+rmse: 3.12185729e-07
+encrypt_seconds: 0.0917802
+conv1_square_seconds: 63.4753812
+conv2_square_seconds: 140.5873533
+fc1_square_seconds: 23.2633596
+fc2_seconds: 11.139966
+decrypt_seconds: 0.0579011
+total_seconds: 238.6158004
+sample_end: 76
+sample_begin: 77
+sample_local_index: 77
+dataset_index: 7827
+label: 3
+plain_prediction: 7
+expected_logits: [-1.496294022, -3.401088715, -0.6076748967, 0.6130149961, 2.231997252, 2.295705318, -2.358064413, 3.323797226, -3.796004295, -2.232645512]
+encrypted_logits: [-1.49629565, -3.401090085, -0.607673174, 0.6130172608, 2.231998061, 2.295706508, -2.358062074, 3.323795023, -3.796003839, -2.232646221]
+encrypted_prediction: 7
+prediction_match: 1
+rmse: 1.604196846e-06
+encrypt_seconds: 0.1500178
+conv1_square_seconds: 74.0170833
+conv2_square_seconds: 120.5390467
+fc1_square_seconds: 17.7131138
+fc2_seconds: 9.2092732
+decrypt_seconds: 0.0450206
+total_seconds: 221.67364
+sample_end: 77
+sample_begin: 78
+sample_local_index: 78
+dataset_index: 7083
+label: 6
+plain_prediction: 6
+expected_logits: [-3.215639353, -3.812305689, 1.301053047, 3.247632265, 2.325287104, 2.306004524, 4.37552166, 0.3630590439, -5.38957262, -2.30177021]
+encrypted_logits: [-3.21563919, -3.81230572, 1.301052225, 3.247632699, 2.325287617, 2.306004957, 4.37552022, 0.3630590951, -5.389571967, -2.301770563]
+encrypted_prediction: 6
+prediction_match: 1
+rmse: 6.299264403e-07
+encrypt_seconds: 0.0975235
+conv1_square_seconds: 62.2437584
+conv2_square_seconds: 111.208486
+fc1_square_seconds: 17.6945205
+fc2_seconds: 8.7014731
+decrypt_seconds: 0.0509781
+total_seconds: 199.9967969
+sample_end: 78
+sample_begin: 79
+sample_local_index: 79
+dataset_index: 6139
+label: 9
+plain_prediction: 9
+expected_logits: [-0.7133225203, 2.101077795, -4.61203146, 1.516755223, -0.02193826437, 0.9816426635, -0.7161518931, 4.69940424, -3.751027822, 7.025986671]
+encrypted_logits: [-0.713322444, 2.101078885, -4.612032647, 1.516754939, -0.0219388826, 0.9816407883, -0.7161554923, 4.699403939, -3.751026798, 7.025986437]
+encrypted_prediction: 9
+prediction_match: 1
+rmse: 1.439871379e-06
+encrypt_seconds: 0.103779
+conv1_square_seconds: 65.0561299
+conv2_square_seconds: 113.8087645
+fc1_square_seconds: 18.5114251
+fc2_seconds: 8.5944196
+decrypt_seconds: 0.0538093
+total_seconds: 206.1283907
+sample_end: 79
+sample_begin: 80
+sample_local_index: 80
+dataset_index: 6395
+label: 8
+plain_prediction: 8
+expected_logits: [3.610891581, -0.9370131493, 1.351657987, -0.2007354051, -1.438332319, -2.234357357, -4.359218597, -2.562451363, 6.737850666, 1.198250175]
+encrypted_logits: [3.610890328, -0.9370121069, 1.351656608, -0.2007352016, -1.438333087, -2.234357383, -4.359218511, -2.562451277, 6.737849684, 1.198251404]
+encrypted_prediction: 8
+prediction_match: 1
+rmse: 8.762088521e-07
+encrypt_seconds: 0.1202501
+conv1_square_seconds: 62.563203
+conv2_square_seconds: 111.0312551
+fc1_square_seconds: 19.050269
+fc2_seconds: 8.8040747
+decrypt_seconds: 0.0653735
+total_seconds: 201.6344917
+sample_end: 80
+sample_begin: 81
+sample_local_index: 81
+dataset_index: 9738
+label: 6
+plain_prediction: 6
+expected_logits: [-2.300536156, -3.867695808, 4.421922207, 2.452468872, 2.331537485, 1.49543047, 5.094147682, -0.3247657418, -4.579370975, -2.737074614]
+encrypted_logits: [-2.300536311, -3.867695455, 4.421921887, 2.452468758, 2.331538749, 1.495430427, 5.094147222, -0.3247648506, -4.579371326, -2.737074397]
+encrypted_prediction: 6
+prediction_match: 1
+rmse: 5.513343547e-07
+encrypt_seconds: 0.0935887
+conv1_square_seconds: 63.5946269
+conv2_square_seconds: 116.2884669
+fc1_square_seconds: 16.7219011
+fc2_seconds: 8.986456
+decrypt_seconds: 0.0450321
+total_seconds: 205.7301369
+sample_end: 81
+sample_begin: 82
+sample_local_index: 82
+dataset_index: 6541
+label: 8
+plain_prediction: 8
+expected_logits: [-0.06681619585, 3.301500797, -3.189910889, -1.907376528, -0.6899663806, -3.743852615, -1.706677079, -5.36849165, 3.978441238, -0.06639450043]
+encrypted_logits: [-0.06681623897, 3.301500538, -3.189908853, -1.907376412, -0.6899664564, -3.743852365, -1.706677574, -5.36849162, 3.978441248, -0.0663951128]
+encrypted_prediction: 8
+prediction_match: 1
+rmse: 7.011754819e-07
+encrypt_seconds: 0.1001637
+conv1_square_seconds: 63.6359392
+conv2_square_seconds: 114.5947813
+fc1_square_seconds: 17.4973859
+fc2_seconds: 8.7618297
+decrypt_seconds: 0.0410148
+total_seconds: 204.6311786
+sample_end: 82
+sample_begin: 83
+sample_local_index: 83
+dataset_index: 5558
+label: 7
+plain_prediction: 7
+expected_logits: [0.6045460701, -4.684619904, 1.751715183, 3.592205048, 0.7653413415, 4.574189663, -1.471436858, 6.45099926, -5.557806492, 1.293703437]
+encrypted_logits: [0.6045445531, -4.684620488, 1.751714132, 3.59220644, 0.765341018, 4.574191421, -1.471436622, 6.450998967, -5.557807493, 1.293704506]
+encrypted_prediction: 7
+prediction_match: 1
+rmse: 1.056832826e-06
+encrypt_seconds: 0.1019772
+conv1_square_seconds: 65.3530434
+conv2_square_seconds: 117.5567621
+fc1_square_seconds: 15.5398169
+fc2_seconds: 8.5949141
+decrypt_seconds: 0.0438704
+total_seconds: 207.1904631
+sample_end: 83
+sample_begin: 84
+sample_local_index: 84
+dataset_index: 4785
+label: 3
+plain_prediction: 3
+expected_logits: [-0.35641855, -0.2265445441, -1.103515267, 1.673928857, -0.9477158189, -0.7704653144, 0.2562887073, -0.2941340208, -1.694391966, 1.34638226]
+encrypted_logits: [-0.3564191866, -0.2265450782, -1.103514774, 1.673928701, -0.9477151747, -0.7704642308, 0.2562891325, -0.2941349906, -1.694391385, 1.346380958]
+encrypted_prediction: 3
+prediction_match: 1
+rmse: 7.550621e-07
+encrypt_seconds: 0.0981387
+conv1_square_seconds: 63.6511052
+conv2_square_seconds: 116.7971297
+fc1_square_seconds: 16.082537
+fc2_seconds: 8.7328567
+decrypt_seconds: 0.0399851
+total_seconds: 205.4018098
+sample_end: 84
+sample_begin: 85
+sample_local_index: 85
+dataset_index: 3999
+label: 9
+plain_prediction: 1
+expected_logits: [2.684556961, 5.120698929, -1.112007737, -0.3937317133, -2.173444748, -2.618869305, -1.672935843, -1.518686533, 2.129361391, 3.322251797]
+encrypted_logits: [2.684555264, 5.120699004, -1.112008613, -0.3937315478, -2.173445981, -2.618868627, -1.672935169, -1.518686883, 2.129360594, 3.322250907]
+encrypted_prediction: 1
+prediction_match: 1
+rmse: 8.756163688e-07
+encrypt_seconds: 0.0982189
+conv1_square_seconds: 63.5022128
+conv2_square_seconds: 117.4747174
+fc1_square_seconds: 15.5594406
+fc2_seconds: 8.7753686
+decrypt_seconds: 0.0414953
+total_seconds: 205.4515123
+sample_end: 85
+sample_begin: 86
+sample_local_index: 86
+dataset_index: 9049
+label: 6
+plain_prediction: 6
+expected_logits: [-1.342636943, -1.895977259, 0.2803032696, 0.549235642, 1.047724962, -0.08037071675, 1.342674494, 0.4875990748, -3.227777243, -0.9731787443]
+encrypted_logits: [-1.342637158, -1.895979025, 0.2803025856, 0.5492363635, 1.047726188, -0.08037061936, 1.342674622, 0.4875984582, -3.227777649, -0.9731813585]
+encrypted_prediction: 6
+prediction_match: 1
+rmse: 1.142877303e-06
+encrypt_seconds: 0.0937547
+conv1_square_seconds: 61.3245709
+conv2_square_seconds: 116.707477
+fc1_square_seconds: 16.2411507
+fc2_seconds: 8.6888362
+decrypt_seconds: 0.0410035
+total_seconds: 203.0968553
+sample_end: 86
+sample_begin: 87
+sample_local_index: 87
+dataset_index: 7561
+label: 2
+plain_prediction: 2
+expected_logits: [-0.04380346835, -0.3296621442, 1.467413902, 0.5660650134, -0.1946377158, -1.115034938, -1.270730734, -1.192270994, 0.7292493582, -1.823903203]
+encrypted_logits: [-0.04380297899, -0.3296611189, 1.467413707, 0.5660645822, -0.1946382833, -1.115035217, -1.270731225, -1.1922715, 0.7292494849, -1.823903743]
+encrypted_prediction: 2
+prediction_match: 1
+rmse: 5.214644749e-07
+encrypt_seconds: 0.0960556
+conv1_square_seconds: 62.454385
+conv2_square_seconds: 117.0462961
+fc1_square_seconds: 15.8098905
+fc2_seconds: 8.6974161
+decrypt_seconds: 0.0349125
+total_seconds: 204.1390159
+sample_end: 87
+sample_begin: 88
+sample_local_index: 88
+dataset_index: 9037
+label: 9
+plain_prediction: 9
+expected_logits: [0.9548228383, 4.316372395, -2.978191614, -3.915516615, -11.40188313, -6.121679306, -3.426247358, -4.642248154, 4.865752697, 8.1710186]
+encrypted_logits: [0.9548225226, 4.316374022, -2.978195331, -3.915514502, -11.40188402, -6.121678176, -3.426244272, -4.642248754, 4.865750107, 8.171019045]
+encrypted_prediction: 9
+prediction_match: 1
+rmse: 1.997267407e-06
+encrypt_seconds: 0.1000495
+conv1_square_seconds: 62.0436347
+conv2_square_seconds: 118.953047
+fc1_square_seconds: 15.4148543
+fc2_seconds: 8.8020644
+decrypt_seconds: 0.0385947
+total_seconds: 205.3523035
+sample_end: 88
+sample_begin: 89
+sample_local_index: 89
+dataset_index: 7773
+label: 4
+plain_prediction: 4
+expected_logits: [-0.06577183306, -0.2435833663, -0.8798072934, -1.665428042, 2.051586866, -2.586124182, 0.03066916019, -0.4361120462, -0.5141607523, 0.5495851636]
+encrypted_logits: [-0.06577152554, -0.243583734, -0.8798076409, -1.665428368, 2.051587219, -2.586124729, 0.03066967823, -0.4361130272, -0.5141599085, 0.5495849317]
+encrypted_prediction: 4
+prediction_match: 1
+rmse: 5.362690185e-07
+encrypt_seconds: 0.0988175
+conv1_square_seconds: 62.5376856
+conv2_square_seconds: 116.7228339
+fc1_square_seconds: 15.3995973
+fc2_seconds: 8.7596597
+decrypt_seconds: 0.0429038
+total_seconds: 203.5615782
+sample_end: 89
+sample_begin: 90
+sample_local_index: 90
+dataset_index: 1596
+label: 0
+plain_prediction: 7
+expected_logits: [3.307027817, -4.787257195, 2.085622311, 0.8784089684, 0.04581731558, -0.1916051507, -0.5407455564, 4.623870373, -3.134266615, -1.334841132]
+encrypted_logits: [3.307027145, -4.787255546, 2.085622543, 0.8784085108, 0.04581705265, -0.1916050564, -0.5407459142, 4.623870196, -3.13426521, -1.334838943]
+encrypted_prediction: 7
+prediction_match: 1
+rmse: 1.021402002e-06
+encrypt_seconds: 0.1130325
+conv1_square_seconds: 64.0428936
+conv2_square_seconds: 118.5970518
+fc1_square_seconds: 15.2448336
+fc2_seconds: 8.6232029
+decrypt_seconds: 0.0457616
+total_seconds: 206.6668374
+sample_end: 90
+sample_begin: 91
+sample_local_index: 91
+dataset_index: 311
+label: 6
+plain_prediction: 6
+expected_logits: [-4.06101656, -2.260630846, 1.23132515, 2.203587532, 0.7911558747, -2.253150463, 10.09563923, -1.501895189, -3.099937916, -4.606604576]
+encrypted_logits: [-4.061018459, -2.260630688, 1.23132466, 2.203588618, 0.7911553576, -2.253150086, 10.09564171, -1.501895659, -3.099940547, -4.606605191]
+encrypted_prediction: 6
+prediction_match: 1
+rmse: 1.383852463e-06
+encrypt_seconds: 0.0949352
+conv1_square_seconds: 61.4901903
+conv2_square_seconds: 113.8213098
+fc1_square_seconds: 15.4521099
+fc2_seconds: 8.4617428
+decrypt_seconds: 0.0400063
+total_seconds: 199.3603474
+sample_end: 91
+sample_begin: 92
+sample_local_index: 92
+dataset_index: 7081
+label: 4
+plain_prediction: 8
+expected_logits: [0.0006785690784, -1.325524688, 0.304292053, 0.495634377, 0.9433566928, -0.5360906124, -1.001673102, -0.5663790107, 1.416859627, -0.8924434781]
+encrypted_logits: [0.0006785637111, -1.325524642, 0.3042921668, 0.4956347575, 0.9433565315, -0.5360904746, -1.001672641, -0.5663792288, 1.416859216, -0.8924437025]
+encrypted_prediction: 8
+prediction_match: 1
+rmse: 2.617142803e-07
+encrypt_seconds: 0.0938626
+conv1_square_seconds: 61.4718839
+conv2_square_seconds: 112.9657567
+fc1_square_seconds: 15.6313882
+fc2_seconds: 8.4133298
+decrypt_seconds: 0.0354604
+total_seconds: 198.6117399
+sample_end: 92
+sample_begin: 93
+sample_local_index: 93
+dataset_index: 3547
+label: 9
+plain_prediction: 9
+expected_logits: [1.909653187, 0.05698631704, -2.057906151, -1.180902004, -0.5927585959, -1.193189621, -2.862392426, -0.09378911555, 0.8412545919, 2.299337864]
+encrypted_logits: [1.909653615, 0.05698593933, -2.057905215, -1.18090178, -0.5927582081, -1.193190444, -2.862390811, -0.09379062655, 0.8412547487, 2.299337864]
+encrypted_prediction: 9
+prediction_match: 1
+rmse: 8.36337498e-07
+encrypt_seconds: 0.0939689
+conv1_square_seconds: 62.1741277
+conv2_square_seconds: 111.773379
+fc1_square_seconds: 15.7642665
+fc2_seconds: 8.5729602
+decrypt_seconds: 0.0393141
+total_seconds: 198.4180792
+sample_end: 93
+sample_begin: 94
+sample_local_index: 94
+dataset_index: 1408
+label: 1
+plain_prediction: 1
+expected_logits: [0.9624100924, 9.128860474, -1.728330135, -0.5694320798, -4.9231987, -0.8995868564, -2.899662256, -3.200252533, -1.886644244, 6.22700882]
+encrypted_logits: [0.9624105581, 9.128860544, -1.728329252, -0.5694315373, -4.923198297, -0.8995867925, -2.899661999, -3.200254456, -1.886643446, 6.227009091]
+encrypted_prediction: 1
+prediction_match: 1
+rmse: 7.706331254e-07
+encrypt_seconds: 0.0967718
+conv1_square_seconds: 61.7321688
+conv2_square_seconds: 111.2199948
+fc1_square_seconds: 18.763869
+fc2_seconds: 8.4853048
+decrypt_seconds: 0.0422901
+total_seconds: 200.3404554
+sample_end: 94
+sample_begin: 95
+sample_local_index: 95
+dataset_index: 7616
+label: 0
+plain_prediction: 0
+expected_logits: [7.469502449, 0.05085171759, 5.183628559, -0.2752383351, -2.576273441, -2.169933319, 0.6773235202, -9.281571388, 1.662522674, -2.732673883]
+encrypted_logits: [7.469501282, 0.05085234792, 5.183629979, -0.2752371238, -2.576274436, -2.169932586, 0.6773238111, -9.281571583, 1.662522245, -2.732674941]
+encrypted_prediction: 0
+prediction_match: 1
+rmse: 9.053476764e-07
+encrypt_seconds: 0.0967729
+conv1_square_seconds: 62.3431861
+conv2_square_seconds: 112.5518796
+fc1_square_seconds: 18.8818515
+fc2_seconds: 8.7152087
+decrypt_seconds: 0.035856
+total_seconds: 202.6248326
+sample_end: 95
+sample_begin: 96
+sample_local_index: 96
+dataset_index: 5485
+label: 8
+plain_prediction: 8
+expected_logits: [2.641560316, -3.915152311, 0.3862251937, -2.388493538, 0.8107077479, -3.406940937, -1.13122642, -5.046113014, 6.360141277, -3.888684034]
+encrypted_logits: [2.641560758, -3.915152684, 0.3862253157, -2.388493692, 0.8107062667, -3.406940521, -1.131228061, -5.046111912, 6.360143235, -3.888683823]
+encrypted_prediction: 8
+prediction_match: 1
+rmse: 1.02602637e-06
+encrypt_seconds: 0.0945013
+conv1_square_seconds: 63.3502567
+conv2_square_seconds: 113.6003215
+fc1_square_seconds: 18.5016345
+fc2_seconds: 8.9060757
+decrypt_seconds: 0.0334705
+total_seconds: 204.4863147
+sample_end: 96
+sample_begin: 97
+sample_local_index: 97
+dataset_index: 2323
+label: 8
+plain_prediction: 1
+expected_logits: [3.045607328, 3.256388903, -1.130396962, -4.99684763, -5.316735268, -3.933647394, -2.193081617, -5.785199165, 2.890504599, 2.404503822]
+encrypted_logits: [3.045608456, 3.256389704, -1.130397119, -4.996848554, -5.316737663, -3.933649266, -2.193081495, -5.785202165, 2.890505543, 2.404504658]
+encrypted_prediction: 1
+prediction_match: 1
+rmse: 1.504535111e-06
+encrypt_seconds: 0.0942251
+conv1_square_seconds: 62.8162699
+conv2_square_seconds: 113.4537642
+fc1_square_seconds: 18.2413769
+fc2_seconds: 8.5019007
+decrypt_seconds: 0.0336261
+total_seconds: 203.1412264
+sample_end: 97
+sample_begin: 98
+sample_local_index: 98
+dataset_index: 7990
+label: 0
+plain_prediction: 0
+expected_logits: [4.453289032, -2.575173855, 1.345331907, -2.228970528, 0.5591971278, -2.90444994, -3.253700256, -2.134009838, -1.28948462, -1.90356195]
+encrypted_logits: [4.453288685, -2.575172763, 1.34533071, -2.228970111, 0.5591968793, -2.904449882, -3.25369774, -2.134012368, -1.289483149, -1.903560546]
+encrypted_prediction: 0
+prediction_match: 1
+rmse: 1.408975115e-06
+encrypt_seconds: 0.1061191
+conv1_square_seconds: 62.8510949
+conv2_square_seconds: 111.8236349
+fc1_square_seconds: 17.9616284
+fc2_seconds: 8.8807633
+decrypt_seconds: 0.0399751
+total_seconds: 201.6634006
+sample_end: 98
+sample_begin: 99
+sample_local_index: 99
+dataset_index: 3990
+label: 4
+plain_prediction: 2
+expected_logits: [0.3037670851, -2.883404255, 6.418162823, 1.576283813, 6.214408398, 0.4199835062, 2.576750517, 1.092197418, -1.865255713, -3.176970482]
+encrypted_logits: [0.3037667416, -2.88340535, 6.418164523, 1.576283628, 6.214409352, 0.4199834314, 2.576750961, 1.09219717, -1.865258055, -3.176971794]
+encrypted_prediction: 2
+prediction_match: 1
+rmse: 1.123435891e-06
+encrypt_seconds: 0.0941542
+conv1_square_seconds: 62.4316169
+conv2_square_seconds: 112.4671174
+fc1_square_seconds: 17.5074712
+fc2_seconds: 8.9516287
+decrypt_seconds: 0.044742
+total_seconds: 201.496792
+sample_end: 99
+batch_match_count: 100
+batch_sample_count: 100
+batch_total_seconds: 20194.51712

@@ -1,0 +1,53 @@
+{
+  "experiment": "openfhe_cheb_square_x2_e2e",
+  "dataset_index": 5422,
+  "label": 1,
+  "plain_prediction": 1,
+  "ring_dimension": 32768,
+  "batch_size": 16384,
+  "rotation_keys": 71,
+  "conv1_channel_done": 7,
+  "conv2_channel_done": 15,
+  "expected_logits": [
+    1.508083701,
+    5.185118675,
+    -1.377742767,
+    -0.8721038103,
+    -3.827765942,
+    -2.97330904,
+    -2.463495016,
+    -1.10887754,
+    1.807509184,
+    1.739316106
+  ],
+  "encrypted_logits": [
+    1.508083507,
+    5.185117609,
+    -1.377741973,
+    -0.8721037213,
+    -3.827765676,
+    -2.973308598,
+    -2.463494951,
+    -1.108877553,
+    1.807508803,
+    1.739316668
+  ],
+  "encrypted_prediction": 1,
+  "prediction_match": 1,
+  "rmse": 5.043394418e-07,
+  "encrypt_seconds": 0.0339686,
+  "conv1_square_seconds": 14.2372785,
+  "conv2_square_seconds": 67.2553033,
+  "fc1_square_seconds": 45.6211189,
+  "fc2_seconds": 3.6625123,
+  "decrypt_seconds": 0.0169321,
+  "total_seconds": 132.8478752,
+  "status": "pass",
+  "source_output": "F:\\crypto\\TenSEAL-main\\experiment 2\\openfhe_end_to_end\\result\\openfhe_cheb_square_x2_e2e_output.txt",
+  "implementation": {
+    "library": "OpenFHE",
+    "scheme": "CKKS",
+    "frontend": "MSYS2/MinGW64 C++",
+    "tenseal_dependency": false
+  }
+}

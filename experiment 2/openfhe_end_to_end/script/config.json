@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "data_root": "F:/crypto/TenSEAL-main/experiment 2/dataset/cifar10",
+  "output_dir": "F:/crypto/TenSEAL-main/experiment 2/openfhe_end_to_end/result",
+  "sample_indices_path": "F:/crypto/TenSEAL-main/experiment 2/encrypted_inference/result/fixed_sample_indices_1000_stratified_seed42.json",
+  "device": "cpu",
+  "num_samples": 1,
+  "models": [
+    "exp01_cifar10_square_x1",
+    "exp02_cifar10_square_x2",
+    "exp03_cifar10_cheb_square_x2"
+  ],
+  "openfhe": {
+    "scheme": "CKKS",
+    "ring_dim": 16384,
+    "batch_size": 4096,
+    "scale_mod_size": 50,
+    "first_mod_size": 60,
+    "level_budget": [4, 4],
+    "levels_available_after_bootstrap": 10,
+    "bootstrap_after": ["act1"]
+  }
+}

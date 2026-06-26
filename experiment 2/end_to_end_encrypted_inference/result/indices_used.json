@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "num_test_samples": 1,
+  "sample_indices_path": "F:\\crypto\\TenSEAL-main\\experiment 2\\encrypted_inference\\result\\fixed_sample_indices_1000_stratified_seed42.json",
+  "indices": [
+    5422
+  ]
+}

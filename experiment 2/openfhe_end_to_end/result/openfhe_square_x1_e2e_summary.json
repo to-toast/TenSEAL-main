@@ -1,0 +1,52 @@
+{
+  "experiment": "openfhe_square_x1_e2e",
+  "dataset_index": 5422,
+  "label": 1,
+  "plain_prediction": 1,
+  "ring_dimension": 32768,
+  "batch_size": 16384,
+  "conv_channel_done": 7,
+  "expected_logits": [
+    2.995365858,
+    4.683796883,
+    1.055515409,
+    0.1686935425,
+    -1.236254692,
+    -1.167137027,
+    1.240201354,
+    -0.65404737,
+    4.031013012,
+    4.580161095
+  ],
+  "encrypted_logits": [
+    2.995365805,
+    4.683797073,
+    1.055515408,
+    0.1686940622,
+    -1.236254436,
+    -1.167137251,
+    1.240200697,
+    -0.6540468711,
+    4.031012479,
+    4.580161171
+  ],
+  "encrypted_prediction": 1,
+  "prediction_match": 1,
+  "rmse": 3.735611919e-07,
+  "encrypt_seconds": 0.0223818,
+  "conv_square_seconds": 7.3541447,
+  "fc1_square_seconds": 6.4578913,
+  "fc2_seconds": 1.1570276,
+  "decrypt_seconds": 0.0107949,
+  "total_seconds": 15.9637709,
+  "status": "pass",
+  "source_output": "F:\\crypto\\TenSEAL-main\\experiment 2\\openfhe_end_to_end\\result\\openfhe_square_x1_e2e_output.txt",
+  "implementation": {
+    "library": "OpenFHE",
+    "scheme": "CKKS",
+    "frontend": "MSYS2/MinGW64 C++",
+    "model": "Square x1",
+    "encrypted_path": "im2col encrypted input -> Conv1 -> Square -> FC1 -> Square -> FC2 -> decrypt logits",
+    "tenseal_dependency": false
+  }
+}

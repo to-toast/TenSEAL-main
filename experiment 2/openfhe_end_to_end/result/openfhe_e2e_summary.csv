@@ -1,0 +1,4 @@
+model,experiment,dataset_index,label,plain_prediction,encrypted_prediction,prediction_match,rmse,total_seconds,ring_dimension,batch_size
+Square x1,openfhe_square_x1_e2e,5422,1,1,1,1,3.735611919e-07,15.9637709,32768,16384
+Square x2,openfhe_square_x2_e2e,5422,1,1,1,1,1.488791429e-06,134.890936,32768,16384
+Cheb+Square x2,openfhe_cheb_square_x2_e2e,5422,1,1,1,1,5.043394418e-07,132.8478752,32768,16384

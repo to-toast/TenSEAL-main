@@ -1,0 +1,25 @@
+[
+  {
+    "model": "cheb_square_x2",
+    "sample_local_index": 0,
+    "experiment": "openfhe_cheb_square_x2_e2e",
+    "ring_dimension": 32768,
+    "batch_size": 16384,
+    "sample_count": 1,
+    "rotation_keys": 138,
+    "dataset_index": 5422,
+    "label": 1,
+    "plain_prediction": 1,
+    "encrypted_prediction": 1,
+    "prediction_match": 1,
+    "rmse": 4.802020801e-07,
+    "encrypt_seconds": 0.1188106,
+    "conv1_square_seconds": 77.4698886,
+    "conv2_square_seconds": 126.1048597,
+    "fc1_square_seconds": 18.269063,
+    "fc2_seconds": 9.8544889,
+    "decrypt_seconds": 0.0811387,
+    "total_seconds": 231.8983142,
+    "status": "pass"
+  }
+]

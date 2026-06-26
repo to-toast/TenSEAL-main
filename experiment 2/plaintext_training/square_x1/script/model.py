@@ -1,0 +1,82 @@
+from __future__ import annotations
+
+from pathlib import Path
+
+import torch
+import torch.nn as nn
+from torchvision import transforms
+
+
+CIFAR10_MEAN = (0.4914, 0.4822, 0.4465)
+CIFAR10_STD = (0.2470, 0.2430, 0.2610)
+
+
+def repo_root() -> Path:
+    return Path(__file__).resolve().parents[4]
+
+
+def default_data_root() -> Path:
+    return repo_root() / "experiment" / "dataset" / "cifar10"
+
+
+def default_result_root() -> Path:
+    return repo_root() / "experiment" / "plaintext_training" / "square_x1" / "result"
+
+
+def build_train_transform() -> transforms.Compose:
+    return transforms.Compose(
+        [
+            transforms.RandomCrop(32, padding=4),
+            transforms.RandomHorizontalFlip(),
+            transforms.ToTensor(),
+            transforms.Normalize(CIFAR10_MEAN, CIFAR10_STD),
+        ]
+    )
+
+
+def build_test_transform() -> transforms.Compose:
+    return transforms.Compose(
+        [
+            transforms.ToTensor(),
+            transforms.Normalize(CIFAR10_MEAN, CIFAR10_STD),
+        ]
+    )
+
+
+class SquareActivation(nn.Module):
+    def forward(self, x: torch.Tensor) -> torch.Tensor:
+        return x * x
+
+
+class CIFAR10SquareX1CNN(nn.Module):
+    def __init__(self) -> None:
+        super().__init__()
+        self.conv1 = nn.Conv2d(3, 8, kernel_size=4, stride=2, padding=1)
+        self.act1 = SquareActivation()
+        self.fc1 = nn.Linear(8 * 16 * 16, 24)
+        self.act2 = SquareActivation()
+        self.fc2 = nn.Linear(24, 10)
+
+    def forward(self, x: torch.Tensor) -> torch.Tensor:
+        x = self.act1(self.conv1(x))
+        x = torch.flatten(x, 1)
+        x = self.act2(self.fc1(x))
+        x = self.fc2(x)
+        return x
+
+    def architecture_dict(self) -> dict:
+        return {
+            "input_shape": [3, 32, 32],
+            "conv1": {"in_channels": 3, "out_channels": 8, "kernel_size": 4, "stride": 2, "padding": 1},
+            "fc1": {"in_features": 8 * 16 * 16, "out_features": 24},
+            "fc2": {"in_features": 24, "out_features": 10},
+            "activations": {
+                "conv1": "Square",
+                "fc1": "Square",
+                "fc2": "Linear",
+            },
+        }
+
+
+def count_trainable_parameters(model: nn.Module) -> int:
+    return sum(param.numel() for param in model.parameters() if param.requires_grad)

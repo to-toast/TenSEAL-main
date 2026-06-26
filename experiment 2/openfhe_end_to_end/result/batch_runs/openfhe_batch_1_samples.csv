@@ -1,0 +1,2 @@
+model,experiment,sample_local_index,dataset_index,label,plain_prediction,encrypted_prediction,prediction_match,rmse,encrypt_seconds,conv1_square_seconds,conv2_square_seconds,fc1_square_seconds,fc2_seconds,decrypt_seconds,total_seconds,status
+cheb_square_x2,openfhe_cheb_square_x2_e2e,0,5422,1,1,1,1,4.802020801e-07,0.1188106,77.4698886,126.1048597,18.269063,9.8544889,0.0811387,231.8983142,pass

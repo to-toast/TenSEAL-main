@@ -1,0 +1,62 @@
+﻿{
+    "timestamp":  "2026-06-08T17:26:32",
+    "cpu":  {
+                "Name":  "12th Gen Intel(R) Core(TM) i5-12600KF",
+                "NumberOfCores":  10,
+                "NumberOfLogicalProcessors":  16,
+                "MaxClockSpeed":  3686,
+                "L2CacheSize":  9728,
+                "L3CacheSize":  20480
+            },
+    "os":  {
+               "Caption":  "Microsoft Windows 11 专业版",
+               "Version":  "10.0.22631",
+               "OSArchitecture":  "64-bit",
+               "FreePhysicalMemory":  44832752,
+               "TotalVisibleMemorySize":  66942568
+           },
+    "gpu":  [
+                {
+                    "Name":  "Todesk Virtual Display Adapter",
+                    "AdapterRAM":  null,
+                    "DriverVersion":  "16.44.2.509"
+                },
+                {
+                    "Name":  "OrayIddDriver Device",
+                    "AdapterRAM":  null,
+                    "DriverVersion":  "17.50.19.949"
+                },
+                {
+                    "Name":  "NVIDIA GeForce RTX 4060",
+                    "AdapterRAM":  4293918720,
+                    "DriverVersion":  "32.0.15.8157"
+                }
+            ],
+    "disks":  [
+                  {
+                      "Name":  "C",
+                      "UsedGB":  160.66,
+                      "FreeGB":  138.91
+                  },
+                  {
+                      "Name":  "D",
+                      "UsedGB":  199.32,
+                      "FreeGB":  454.32
+                  },
+                  {
+                      "Name":  "E",
+                      "UsedGB":  583.96,
+                      "FreeGB":  369.89
+                  },
+                  {
+                      "Name":  "F",
+                      "UsedGB":  323.12,
+                      "FreeGB":  608.38
+                  }
+              ],
+    "openfhe":  {
+                    "install":  "F:/crypto/TenSEAL-main/openfhe-development/install-mingw64",
+                    "cmake_config_exists":  true,
+                    "pke_dll_exists":  true
+                }
+}

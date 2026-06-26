@@ -1,0 +1,26 @@
+experiment: openfhe_square_x2_e2e
+ring_dimension: 32768
+batch_size: 16384
+sample_count: 1
+rotation_keys: 138
+sample_begin: 0
+sample_local_index: 0
+dataset_index: 5422
+label: 1
+plain_prediction: 1
+expected_logits: [1.304743052, 4.039166451, -1.750914812, -2.649665356, -3.347585201, -4.166187763, -3.47676754, -2.123761892, 2.464943886, 2.885889769]
+encrypted_logits: [1.304743926, 4.039165969, -1.7509157, -2.649665086, -3.347587596, -4.166189214, -3.476767953, -2.123762848, 2.464947011, 2.88589102]
+encrypted_prediction: 1
+prediction_match: 1
+rmse: 1.487112016e-06
+encrypt_seconds: 0.0968357
+conv1_square_seconds: 62.1101068
+conv2_square_seconds: 128.7649744
+fc1_square_seconds: 20.0264068
+fc2_seconds: 10.8666259
+decrypt_seconds: 0.0446304
+total_seconds: 221.909645
+sample_end: 0
+batch_match_count: 1
+batch_sample_count: 1
+batch_total_seconds: 236.5664564

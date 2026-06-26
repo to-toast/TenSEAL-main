@@ -1,0 +1,24 @@
+[
+  {
+    "sample_index": 0,
+    "label": 1,
+    "ciphertext_inference_success": true,
+    "decryption_success": true,
+    "predicted_label_available": true,
+    "encrypt_input_seconds": 0.0888442000032228,
+    "encrypted_conv1_seconds": 3.245120199997473,
+    "encrypted_activation_seconds": 0.34288950000336627,
+    "encrypted_linear_seconds": 54.71704789999421,
+    "decrypt_output_seconds": 0.0034623999999894295,
+    "total_pipeline_time_seconds": 58.444045399999595,
+    "plaintext_prediction": 1,
+    "encrypted_prediction": 6,
+    "prediction_match": false,
+    "max_abs_diff": 9.537229555781437,
+    "mean_abs_diff": 3.4681635004394176,
+    "rmse": 4.551763649522953,
+    "plain_confidence": 0.6267445375016357,
+    "enc_confidence": 0.48834247189863494,
+    "within_tolerance": false
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "experiment_name": "exp01_cifar10_square_x1",
+    "model_label": "Square x1",
+    "ckks_profile": "8192 / [31, 26x6, 31]",
+    "num_samples": 10,
+    "successful_samples": 10,
+    "ciphertext_inference_success": true,
+    "encrypted_accuracy": 0.3,
+    "prediction_match_rate": 0.8,
+    "within_tolerance_rate": 0.0,
+    "avg_rmse": 0.605186093001212,
+    "avg_max_abs_diff": 1.0812760007717426,
+    "avg_pipeline_time_per_sample_seconds": 5.187061660000109
+  },
+  {
+    "experiment_name": "exp02_cifar10_square_x2",
+    "model_label": "Square x2",
+    "ckks_profile": "16384 / [40, 26x8, 40]",
+    "num_samples": 10,
+    "successful_samples": 10,
+    "ciphertext_inference_success": true,
+    "encrypted_accuracy": 0.2,
+    "prediction_match_rate": 0.3,
+    "within_tolerance_rate": 0.0,
+    "avg_rmse": 4.660752781777257,
+    "avg_max_abs_diff": 9.916848944753296,
+    "avg_pipeline_time_per_sample_seconds": 22.234273649999885
+  },
+  {
+    "experiment_name": "exp03_cifar10_cheb_square_x2",
+    "model_label": "Cheb+Square x2",
+    "ckks_profile": "16384 / [40, 26x8, 40]",
+    "num_samples": 10,
+    "successful_samples": 10,
+    "ciphertext_inference_success": true,
+    "encrypted_accuracy": 0.5,
+    "prediction_match_rate": 0.4,
+    "within_tolerance_rate": 0.0,
+    "avg_rmse": 1.9907462833731955,
+    "avg_max_abs_diff": 3.4838366280888673,
+    "avg_pipeline_time_per_sample_seconds": 18.402286950000054
+  }
+]

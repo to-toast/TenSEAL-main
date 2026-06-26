@@ -1,0 +1,20 @@
+{
+  "checkpoint": "F:\\crypto\\TenSEAL-main\\experiment\\plaintext_training\\cheb_square_x2\\result\\beta\\beta_0p50\\best.pt",
+  "test_loss": 0.8938108062744141,
+  "test_accuracy": 0.6953,
+  "total_samples": 10000,
+  "per_class_accuracy": {
+    "airplane": 0.756,
+    "automobile": 0.776,
+    "bird": 0.57,
+    "cat": 0.482,
+    "deer": 0.676,
+    "dog": 0.57,
+    "frog": 0.812,
+    "horse": 0.751,
+    "ship": 0.809,
+    "truck": 0.751
+  },
+  "cheb_beta": 0.5,
+  "experiment_name": "exp03_cifar10_cheb_square_x2_beta_0p50"
+}
